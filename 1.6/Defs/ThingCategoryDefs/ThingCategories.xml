@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+	<ThingCategoryDef>
+		<defName>LOTR_Handwear</defName>
+		<label>handwear</label>
+		<parent>Apparel</parent>
+		<iconPath>Things/Apparel/Handwear/LOTR_Handwear_GondorBracersLeather</iconPath>
+	</ThingCategoryDef>
+
+	<ThingCategoryDef>
+		<defName>LOTR_Legwear</defName>
+		<label>legwear</label>
+		<parent>Apparel</parent>
+		<iconPath>Things/Apparel/Legwear/LOTR_Legwear_ChaussesPlate</iconPath>
+	</ThingCategoryDef>
+
+	<ThingCategoryDef>
+		<defName>LOTR_Footwear</defName>
+		<label>footwear</label>
+		<parent>Apparel</parent>
+		<iconPath>Things/Apparel/Footwear/LOTR_Footwear_BootsPlate</iconPath>
+	</ThingCategoryDef>
+
+
+</Defs>

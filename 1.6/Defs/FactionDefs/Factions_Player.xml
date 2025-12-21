@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<FactionDef ParentName="PlayerFactionBase">
+		<defName>LOTR_PlayerGondorFaction</defName>
+		<label>Last Bastion</label>
+		<description>Rebuild Gondor’s legacy from ruin.</description>
+		<isPlayer>true</isPlayer>
+		<pawnSingular>gondorian</pawnSingular>
+		<pawnsPlural>gondorians</pawnsPlural>
+		<basicMemberKind>LOTR_GondorianColonist</basicMemberKind>
+		<techLevel>Medieval</techLevel>
+		<backstoryFilters>
+			<li>
+				<categories>
+					<li>GondorHigh</li>
+				</categories>
+			</li>
+		</backstoryFilters>
+		<factionIconPath>MapIcons/GondorCastle</factionIconPath>
+		<settlementTexturePath>WorldObjects/MedievalSettlement</settlementTexturePath>
+		<playerInitialSettlementNameMaker>NamerInitialSettlementColony</playerInitialSettlementNameMaker>
+		<factionNameMaker>NamerFactionTribal</factionNameMaker>
+		<settlementNameMaker>LOTR_Namer_GondorSettlements</settlementNameMaker>
+		<allowedCultures><li>LOTR_Gondorian</li></allowedCultures>
+		<forageabilityFactor>1.4</forageabilityFactor>
+		<startingResearchTags>
+			<li>TribalStart</li>
+		</startingResearchTags>
+		<startingTechprintsResearchTags>
+			<li>TribalStart</li>
+			<li>TribalStartTechprints</li>
+		</startingTechprintsResearchTags>
+		<apparelStuffFilter>
+			<thingDefs>
+				<li>Cloth</li>
+				<li>Steel</li>
+			</thingDefs>
+		</apparelStuffFilter>
+		<recipePrerequisiteTags>
+			<li>Tribal</li>
+		</recipePrerequisiteTags>
+	</FactionDef>
+
+</Defs>

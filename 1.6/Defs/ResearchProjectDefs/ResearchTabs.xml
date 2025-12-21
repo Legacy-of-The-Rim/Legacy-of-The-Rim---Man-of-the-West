@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- To add a research tab, make a new ResearchTabDef here and then set the <tab> field of your research project to match it -->
+	<ResearchTabDef>
+		<defName>LOTR_HumanResearchTab</defName>
+		<label>LOTR Human</label>
+		<generalTitle>LOTR human research projects</generalTitle>
+    	<generalDescription>Through patient study and craft at the research bench, unveil the forgotten arts and ancient wisdom of Men.</generalDescription>
+	</ResearchTabDef>
+
+</Defs>

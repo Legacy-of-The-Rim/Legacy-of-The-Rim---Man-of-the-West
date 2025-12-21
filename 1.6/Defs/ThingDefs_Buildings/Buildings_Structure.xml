@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+	<ThingDef ParentName="LOTR_BuildingBase">
+		<defName>LOTR_GondorColumnA</defName>
+		<label>gondor column I</label>
+		<description>A finely carved column of pale stone, adorned with subtle patterns near the crown. Though strong, it is made to bring grace and balance to noble halls and high chambers.</description>
+		<designationCategory>Structure</designationCategory>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<fillPercent>0.25</fillPercent>
+		<pathCost>0</pathCost>
+		
+
+		<statBases>
+			<MaxHitPoints>180</MaxHitPoints>
+			<WorkToBuild>7500</WorkToBuild>
+			<Mass>10</Mass>
+			<Flammability>1.0</Flammability>
+			<Beauty>30</Beauty>
+		</statBases>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Stony</li>
+		</stuffCategories>
+		<costStuffCount>20</costStuffCount>
+		<costList>
+			<Gold>20</Gold>
+		</costList>
+		<size>(1,1)</size>
+
+		<holdsRoof>true</holdsRoof>
+		<canOverlapZones>false</canOverlapZones>
+		<rotatable>false</rotatable>
+		<fertility>0</fertility>
+		<specialDisplayRadius>6.9</specialDisplayRadius><!-- must be kept in sync with roof hold-up radius -->
+		<building>
+			<isInert>true</isInert>
+			<ai_chillDestination>false</ai_chillDestination>
+		</building>
+		<researchPrerequisites>
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+
+		<graphicData>
+			<drawSize>(0.63,1.25)</drawSize>
+			<drawOffset>(0,0,0.2)</drawOffset>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorColumn_A</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shadowData>
+				<volume>(0.3, 0.5, 0.3)</volume>
+				<offset>(0,0,-0.23)</offset>
+			</shadowData>
+			<damageData>
+				<rect>(0.2,0.2,0.6,0.6)</rect>
+			</damageData>
+		</graphicData>
+		<uiIconScale>1.4</uiIconScale>
+	</ThingDef>
+
+		<ThingDef ParentName="LOTR_BuildingBase">
+		<defName>LOTR_GondorColumnB</defName>
+		<label>gondor column II</label>
+		<description>A tall stone column with a dark shaft and white base and cap, built for strength over ornament. Found in keeps, gates, and halls where the weight of stone must be borne with quiet endurance.</description>
+		<designationCategory>Structure</designationCategory>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<fillPercent>0.25</fillPercent>
+		<pathCost>0</pathCost>
+
+		<statBases>
+			<MaxHitPoints>180</MaxHitPoints>
+			<WorkToBuild>7500</WorkToBuild>
+			<Mass>10</Mass>
+			<Flammability>1.0</Flammability>
+			<Beauty>30</Beauty>
+		</statBases>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Stony</li>
+		</stuffCategories>
+		<costStuffCount>20</costStuffCount>
+		<costList>
+			<Gold>20</Gold>
+		</costList>
+		<size>(1,1)</size>
+
+		<holdsRoof>true</holdsRoof>
+		<canOverlapZones>false</canOverlapZones>
+		<rotatable>false</rotatable>
+		<fertility>0</fertility>
+		<specialDisplayRadius>6.9</specialDisplayRadius><!-- must be kept in sync with roof hold-up radius -->
+		<building>
+			<isInert>true</isInert>
+			<ai_chillDestination>false</ai_chillDestination>
+		</building>
+		<researchPrerequisites>
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+
+		<graphicData>
+			<drawSize>(0.63,1.25)</drawSize>
+			<drawOffset>(0,0,0.2)</drawOffset>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorColumn_B</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shadowData>
+				<volume>(0.3, 0.5, 0.3)</volume>
+				<offset>(0,0,-0.23)</offset>
+			</shadowData>
+			<damageData>
+				<rect>(0.2,0.2,0.6,0.6)</rect>
+			</damageData>
+		</graphicData>
+		<uiIconScale>1.4</uiIconScale>
+	</ThingDef>
+
+</Defs>

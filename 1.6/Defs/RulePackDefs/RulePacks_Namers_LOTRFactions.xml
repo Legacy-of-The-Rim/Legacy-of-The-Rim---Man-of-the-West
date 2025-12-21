@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<RulePackDef>
+	  <defName>LOTR_Namer_GondorSettlements</defName>
+	  <rulePack>
+		<rulesStrings>
+		  <li>r_name->Minas Tirith</li>
+		  <li>r_name->Minas Ithil</li>
+		  <li>r_name->Imloth Melui</li>
+		  <li>r_name->Athradern</li>
+		  <li>r_name->Minas Alphronnath</li>
+		  <li>r_name->Lond Rovalas</li>
+		  <li>r_name->Mornamar</li>
+		  <li>r_name->Lond Galen</li>
+		  <li>r_name->Carfaroth</li>
+		  <li>r_name->Annulond</li>
+		  <li>r_name->Emyn Arnen</li>
+		  <li>r_name->Caras Ithilant</li>
+		  <li>r_name->Osgiliath</li>
+		  <li>r_name->Dol Amroth</li>
+		  <li>r_name->Pelargir</li>
+		  <li>r_name->Calembel</li>
+		  <li>r_name->Ethring</li>
+		  <li>r_name->Linhir</li>
+		  <li>r_name->Tarnost</li>
+		  <li>r_name->Lossarnach</li>
+		  <li>r_name->Lebennin</li>
+		  <li>r_name->Harlond</li>
+		  <li>r_name->Erech</li>
+		  <li>r_name->Morannon</li>
+		  <li>r_name->Cair Andros</li>
+		</rulesStrings>
+	  </rulePack>
+	</RulePackDef>
+
+	<RulePackDef>
+	  <defName>LOTR_NamerPersonLOTRUtility</defName>
+	  <rulePack>
+		<rulesFiles>
+		  <li>LOTR_HumanFirst_Male->Names/LOTR_HumanFirst_Male</li>
+		  <li>LOTR_HumanFirst_Female->Names/LOTR_HumanFirst_Female</li>	  
+		  <li>LOTR_HumanLast->Names/LOTR_HumanLast</li>
+		</rulesFiles>
+	  </rulePack>
+	</RulePackDef>
+
+	<RulePackDef>
+		<defName>LOTR_NamerPersonHuman</defName>
+		<include>
+		  <li>LOTR_NamerPersonLOTRUtility</li>
+		</include>
+		<rulePack>
+		  <rulesStrings>
+			<li>r_name(p=2)->[LOTR_HumanFirst_Male] [LOTR_HumanLast]</li>
+		  </rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<RulePackDef>
+		<defName>LOTR_NamerPersonHumanFemale</defName>
+		<include>
+		  <li>LOTR_NamerPersonLOTRUtility</li>
+		</include>
+		<rulePack>
+		  <rulesStrings>
+			<li>r_name(p=2)->[LOTR_HumanFirst_Female] [LOTR_HumanLast]</li>
+		  </rulesStrings>
+		</rulePack>
+	</RulePackDef>
+  
+	<RulePackDef>
+    <defName>LOTR_LeaderTitleMaker_Gondor</defName>
+		<rulePack>
+		  <rulesStrings>
+			<li>cultureLeaderTitle->[cultureLeaderNoun]</li>
+			<li>r_leaderTitle(p=1)->[cultureLeaderNoun]</li>
+
+			<li>cultureLeaderNoun->steward</li>
+		  </rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+</Defs>

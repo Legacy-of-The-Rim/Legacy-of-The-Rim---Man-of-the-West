@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingDef ParentName="LOTR_ApparelMakeableBase" >
+		<defName>LOTR_Apparel_Underpants</defName>
+		<label>underpants</label>
+		<description>Simple linen garments worn beneath armor or robe, offering a measure of comfort in all seasons. They serve no purpose in battle — save modesty and warmth.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Legwear/LOTR_Legwear_Underpants</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+
+		<costStuffCount>50</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToMake>2000</WorkToMake>
+			<Mass>1</Mass>
+			<StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.31</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.08</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorBasicArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>3</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+
+		<apparel>
+			<bodyPartGroups>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<layers>
+				<li>OnSkin</li>
+			</layers>
+			<tags>
+				<li>LOTR_Apparel_Underpants</li>
+				<li>MedievalMilitaryBasic</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+		</apparel>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+	</ThingDef>
+
+
+	<ThingDef Name="LOTR_Base_ArmoredPants" ParentName="LOTR_ApparelMakeableBase"  Abstract="True">
+		<apparel>
+			<bodyPartGroups>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+		</apparel>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_Base_ArmoredPants">
+		<defName>LOTR_Apparel_ChaussesPadded</defName>
+		<label>padded chausses</label>
+		<description>Quilted leggings stuffed with wool or tow, worn beneath mail or on their own. They soften the weight of armor and offer modest protection against cuts and bruises.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Legwear/LOTR_Legwear_ChaussesPadded</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<costStuffCount>70</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToMake>8000</WorkToMake>
+			<Mass>4</Mass>
+			<StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.5</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.15</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorBasicArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>4</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<apparel>
+			<tags>
+				<li>LOTR_Apparel_ChaussesPadded</li>
+				<li>MedievalMilitaryBasic</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_Base_ArmoredPants">
+		<defName>LOTR_Apparel_ChaussesChain</defName>
+		<label>chain chausses</label>
+		<description>Flexible leggings of interlinked steel rings, worn to guard the thighs and shins. Favoured by seasoned warriors, they provide strong defense while allowing freedom of movement.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Legwear/LOTR_Legwear_ChaussesChain</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<costStuffCount>70</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToMake>19000</WorkToMake>
+			<Mass>9</Mass>
+			<StuffEffectMultiplierArmor>0.378</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorStandardArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>6</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<apparel>
+			<tags>
+				<li>LOTR_Apparel_ChaussesChain</li>
+				<li>MedievalMilitaryBasic</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_Base_ArmoredPants">
+		<defName>LOTR_Apparel_ChaussesPlate</defName>
+		<label>plate chausses</label>
+		<description>Heavy greaves and cuisses forged of steel, covering leg and joint with overlapping plates. Though burdensome, they are prized by knights and elite soldiers who must stand unbroken in the shieldwall.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Legwear/LOTR_Legwear_ChaussesPlate</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<costStuffCount>80</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>140</MaxHitPoints>
+			<WorkToMake>35000</WorkToMake>
+			<Mass>6</Mass>
+			<StuffEffectMultiplierArmor>0.458</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorAdvancedArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>10</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<apparel>
+			<tags>
+				<li>LOTR_Apparel_ChaussesPlate</li>
+				<li>MedievalMilitaryAdvanced</li>
+				<li>MedievalPrestigeCombatGear</li>
+			</tags>
+		</apparel>
+	</ThingDef>
+
+</Defs>

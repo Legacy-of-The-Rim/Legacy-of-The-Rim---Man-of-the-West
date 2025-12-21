@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingDef ParentName="LOTR_BaseShield">
+		<defName>LOTR_Shield_GondorA</defName>
+		<label>gondor regular shield</label>
+		<description>Forged in the armories of Minas Tirith, this shield bears the White Tree upon a field of black — a symbol of Gondor’s endurance through ages of shadow. Crafted of layered wood and iron, it is both functional and noble, used by the Tower Guard and footmen alike. In its curve lies the strength of the West, holding firm against the encroaching dark.</description>
+		<graphicData>
+			<texPath>Things/Shields/LOTR_ShieldGondorA</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.1</drawSize>
+		</graphicData>
+		<stuffCategories>
+			<li>Woody</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>100</costStuffCount>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<Flammability>1</Flammability>
+			<StuffEffectMultiplierArmor>0.40</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Heat>0.1</StuffEffectMultiplierInsulation_Heat>
+			<WorkToMake>3000</WorkToMake>
+			<Mass>3</Mass>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorShields</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>10</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<comps>
+			<li Class="VEF.Apparels.CompProperties_Shield">
+				<shieldTags>
+					<li>MedievalDecent</li>
+					<li>LOTR_Shield_GondorA</li>
+				</shieldTags>
+				<useDeflectMetalEffect>true</useDeflectMetalEffect>
+				<coveredBodyPartGroups>
+					<li>Torso</li>
+					<li>Arms</li>
+					<li>Hands</li>
+				</coveredBodyPartGroups>
+				<offHandGraphicData>
+					<texPath>Things/Shields/LOTR_ShieldGondorA</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<shaderType>CutoutComplex</shaderType>
+					<drawSize>1.5</drawSize>
+				</offHandGraphicData>
+				<offHandHoldOffset>
+					<northDefault>
+						<offset>(0, 0, 0.2)</offset>
+						<behind>true</behind>
+					</northDefault>
+					<east>
+						<offset>(-0.15, 0, 0.2)</offset>
+						<behind>true</behind>
+					</east>
+					<south>
+						<offset>(0.12, -0.047, 0.25)</offset>
+					</south>
+					<west>
+						<offset>(0.15, 0, 0.2)</offset>
+						<behind>false</behind>
+					</west>
+				</offHandHoldOffset>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_BaseShield">
+		<defName>LOTR_Shield_GondorB</defName>
+		<label>gondor round shield</label>
+		<description>The simplest and most affordable shield in Gondor’s armories. Issued to light infantry and levies, it offers basic protection without weighing its bearer down, favoring mobility over endurance in prolonged combat.</description>
+		<graphicData>
+			<texPath>Things/Shields/LOTR_ShieldGondorB</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.1</drawSize>
+		</graphicData>
+		<stuffCategories>
+			<li>Woody</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>60</costStuffCount>
+		<statBases>
+			<MaxHitPoints>80</MaxHitPoints>
+			<Flammability>1</Flammability>
+			<StuffEffectMultiplierArmor>0.25</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Heat>0.1</StuffEffectMultiplierInsulation_Heat>
+			<WorkToMake>1500</WorkToMake>
+			<Mass>2</Mass>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorShields</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>5</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<comps>
+			<li Class="VEF.Apparels.CompProperties_Shield">
+				<shieldTags>
+					<li>MedievalDecent</li>
+					<li>LOTR_Shield_GondorB</li>
+				</shieldTags>
+				<useDeflectMetalEffect>true</useDeflectMetalEffect>
+				<coveredBodyPartGroups>
+					<li>Torso</li>
+					<li>Arms</li>
+					<li>Hands</li>
+				</coveredBodyPartGroups>
+				<offHandGraphicData>
+					<texPath>Things/Shields/LOTR_ShieldGondorB</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<shaderType>CutoutComplex</shaderType>
+					<drawSize>1.5</drawSize>
+				</offHandGraphicData>
+				<offHandHoldOffset>
+					<northDefault>
+						<offset>(0, 0, 0.2)</offset>
+						<behind>true</behind>
+					</northDefault>
+					<east>
+						<offset>(-0.15, 0, 0.2)</offset>
+						<behind>true</behind>
+					</east>
+					<south>
+						<offset>(0.12, -0.047, 0.25)</offset>
+					</south>
+					<west>
+						<offset>(0.15, 0, 0.2)</offset>
+						<behind>false</behind>
+					</west>
+				</offHandHoldOffset>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_BaseShield">
+		<defName>LOTR_Shield_GondorC</defName>
+		<label>gondor heater shield</label>
+		<description>Balanced and versatile, this shield provides reliable defense while allowing freedom of movement. Favored by Gondorian captains and mobile troops who require both agility and protection on the battlefield.</description>
+		<graphicData>
+			<texPath>Things/Shields/LOTR_ShieldGondorC</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.1</drawSize>
+		</graphicData>
+		<stuffCategories>
+			<li>Woody</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>80</costStuffCount>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<Flammability>1</Flammability>
+			<StuffEffectMultiplierArmor>0.32</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Heat>0.1</StuffEffectMultiplierInsulation_Heat>
+			<WorkToMake>2500</WorkToMake>
+			<Mass>2.5</Mass>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorShields</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<comps>
+			<li Class="VEF.Apparels.CompProperties_Shield">
+				<shieldTags>
+					<li>MedievalDecent</li>
+					<li>LOTR_Shield_GondorC</li>
+				</shieldTags>
+				<useDeflectMetalEffect>true</useDeflectMetalEffect>
+				<coveredBodyPartGroups>
+					<li>Torso</li>
+					<li>Arms</li>
+					<li>Hands</li>
+				</coveredBodyPartGroups>
+				<offHandGraphicData>
+					<texPath>Things/Shields/LOTR_ShieldGondorC</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<shaderType>CutoutComplex</shaderType>
+					<drawSize>1.5</drawSize>
+				</offHandGraphicData>
+				<offHandHoldOffset>
+					<northDefault>
+						<offset>(0, 0, 0.2)</offset>
+						<behind>true</behind>
+					</northDefault>
+					<east>
+						<offset>(-0.15, 0, 0.2)</offset>
+						<behind>true</behind>
+					</east>
+					<south>
+						<offset>(0.12, -0.047, 0.25)</offset>
+					</south>
+					<west>
+						<offset>(0.15, 0, 0.2)</offset>
+						<behind>false</behind>
+					</west>
+				</offHandHoldOffset>
+			</li>
+		</comps>
+	</ThingDef>
+
+</Defs>

@@ -1,0 +1,610 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Defs>
+  <BackstoryDef>
+    <defName>LOTR_Gondor_SwanKnight</defName>
+    <title>swan knight</title>
+    <titleShort>knight</titleShort>
+    <description>[PAWN_nameDef] served among the elite Swan Knights of Dol Amroth, upholding honor and protecting the nobility. [PAWN_pronoun] was highly trained in swordsmanship and horsemanship.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Melee>6</Melee>
+      <Shooting>2</Shooting>
+      <Social>2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+      <li>ManualSkilled</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_CitadelScholar</defName>
+    <title>citadel scholar</title>
+    <titleShort>scholar</titleShort>
+    <description>[PAWN_nameDef] spent years in the archives of Minas Tirith, studying the ancient lore of Gondor and Númenor. [PAWN_pronoun] advised stewards and nobles alike.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>6</Intellectual>
+      <Social>3</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+      <li>ManualSkilled</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_RangerOfIthilien</defName>
+    <title>ranger of Ithilien</title>
+    <titleShort>ranger</titleShort>
+    <description>[PAWN_nameDef] patrolled the wilds of Ithilien, watching the borders and striking from the shadows. [PAWN_pronoun] was skilled in survival and archery.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Shooting>6</Shooting>
+      <Plants>2</Plants>
+      <Melee>2</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_WardenOfTheWhiteTower</defName>
+    <title>warden of the White Tower</title>
+    <titleShort>warden</titleShort>
+    <description>[PAWN_nameDef] guarded the highest halls of Minas Tirith, serving the steward himself. [PAWN_pronoun] was revered for loyalty and vigilance.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Shooting>3</Shooting>
+      <Melee>4</Melee>
+      <Social>2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_ScribeOfTheSteward</defName>
+    <title>scribe of the steward</title>
+    <titleShort>scribe</titleShort>
+    <description>[PAWN_nameDef] recorded decrees and managed correspondence for the ruling steward. [PAWN_pronoun] was detail-oriented and deeply literate.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>5</Intellectual>
+      <Social>3</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_CaptainOfMinasTirith</defName>
+    <title>captain of Minas Tirith</title>
+    <titleShort>captain</titleShort>
+    <description>[PAWN_nameDef] commanded a company of Gondorian soldiers, leading them in defense of the White City.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Melee>5</Melee>
+      <Social>3</Social>
+      <Shooting>2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Social</li>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_BannerBearer</defName>
+    <title>banner bearer</title>
+    <titleShort>bearer</titleShort>
+    <description>[PAWN_nameDef] carried the banner of Gondor into battle, inspiring allies and holding the line.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>4</Social>
+      <Melee>3</Melee>
+      <Shooting>1</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_Archivist</defName>
+    <title>royal archivist</title>
+    <titleShort>archivist</titleShort>
+    <description>[PAWN_nameDef] preserved and catalogued ancient scrolls and histories in the royal archives.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>7</Intellectual>
+      <Crafting>2</Crafting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_FalconerOfDolAmroth</defName>
+    <title>falconer of Dol Amroth</title>
+    <titleShort>falconer</titleShort>
+    <description>[PAWN_nameDef] trained hawks for the noble house of Dol Amroth, gaining expertise in animal handling.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Animals>6</Animals>
+      <Shooting>2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Animals</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_CourtPhysician</defName>
+    <title>court physician</title>
+    <titleShort>physician</titleShort>
+    <description>[PAWN_nameDef] tended to the wounded and sick of the Gondorian court, often using herbal lore and skill.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Medicine>6</Medicine>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Caring</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_MasterOfCoin</defName>
+    <title>master of coin</title>
+    <titleShort>treasurer</titleShort>
+    <description>[PAWN_nameDef] managed the finances of a Gondorian province, ensuring taxes were fair and funds flowed.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>5</Social>
+      <Intellectual>3</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+      <li>ManualSkilled</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_GuardOfOsgiliath</defName>
+    <title>guard of Osgiliath</title>
+    <titleShort>guard</titleShort>
+    <description>[PAWN_nameDef] fought in the ruins of Osgiliath, holding back incursions from the East with grim determination.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Shooting>4</Shooting>
+      <Melee>4</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_StoneMason</defName>
+    <title>royal stonemason</title>
+    <titleShort>mason</titleShort>
+    <description>[PAWN_nameDef] worked on great monuments and city walls, shaping stone with unmatched precision.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Construction>6</Construction>
+      <Crafting>3</Crafting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Constructing</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_Herald</defName>
+    <title>royal herald</title>
+    <titleShort>herald</titleShort>
+    <description>[PAWN_nameDef] served in the royal court, delivering decrees and maintaining noble genealogies.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>6</Social>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_ArchivistOfNumenor</defName>
+    <title>archivist of Númenor</title>
+    <titleShort>archivist</titleShort>
+    <description>[PAWN_nameDef] specialized in the ancient scrolls from Númenor, becoming a lorekeeper of great renown.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>7</Intellectual>
+      <Social>1</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+      <li>ManualSkilled</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_CaptainOfPelargir</defName>
+    <title>captain of Pelargir</title>
+    <titleShort>captain</titleShort>
+    <description>[PAWN_nameDef] commanded Gondor’s southern forces and protected the river haven of Pelargir.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Melee>5</Melee>
+      <Shooting>2</Shooting>
+      <Social>3</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Violent</li>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_CourtMinstrel</defName>
+    <title>court minstrel</title>
+    <titleShort>minstrel</titleShort>
+    <description>[PAWN_nameDef] performed music and tales at court, preserving Gondorian culture through art.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Artistic>6</Artistic>
+      <Social>2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Artistic</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_Lawkeeper</defName>
+    <title>lawkeeper</title>
+    <titleShort>lawkeeper</titleShort>
+    <description>[PAWN_nameDef] was trained in the laws of Gondor, serving as a judge and scribe in legal matters.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>5</Intellectual>
+      <Social>3</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_WatchmanOfTheGate</defName>
+    <title>watchman of the gate</title>
+    <titleShort>watchman</titleShort>
+    <description>[PAWN_nameDef] stood guard at the gates of Minas Tirith, greeting travelers and defending against threats.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Shooting>4</Shooting>
+      <Melee>3</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+  
+  <BackstoryDef>
+    <defName>LOTR_Gondor_HighSepton</defName>
+    <title>high septon</title>
+    <titleShort>septon</titleShort>
+    <description>[PAWN_nameDef] led spiritual rites in the great halls of Gondor, guiding nobles and commoners alike.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>6</Social>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+      <li>ManualSkilled</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+    <BackstoryDef>
+    <defName>LOTR_Gondor_ShipwrightOfPelargir</defName>
+    <title>shipwright of Pelargir</title>
+    <titleShort>shipwright</titleShort>
+    <description>[PAWN_nameDef] crafted mighty vessels along the Anduin’s banks, shaping timber into ships that bore Gondor’s banners to distant shores. The rhythm of hammer and saw, and the scent of river and resin, became the music of [PAWN_possessive] days.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Construction>5</Construction>
+      <Crafting>3</Crafting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Constructing</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_HealerOfTheHouses</defName>
+    <title>healer of the Houses of Healing</title>
+    <titleShort>healer</titleShort>
+    <description>[PAWN_nameDef] tended the wounded and sick in the Houses of Healing, learning the secrets of herbs and hope. [PAWN_pronoun] soothed pain and mended wounds, earning the gratitude of Gondor’s folk and the respect of its lords.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Medicine>6</Medicine>
+      <Plants>2</Plants>
+      <Social>1</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Caring</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_LibrarianOfTheCitadel</defName>
+    <title>librarian of the Citadel</title>
+    <titleShort>librarian</titleShort>
+    <description>[PAWN_nameDef] guarded the wisdom of ages in the Citadel’s shadowed libraries, deciphering ancient scripts and guiding scholars through labyrinths of lore. The dust of forgotten tomes and the hush of candlelight became [PAWN_possessive] world.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>6</Intellectual>
+      <Crafting>2</Crafting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_MinstrelOfTheWhiteCity</defName>
+    <title>minstrel of the White City</title>
+    <titleShort>minstrel</titleShort>
+    <description>[PAWN_nameDef] wandered the marble halls and echoing courts of Minas Tirith, weaving tales and melodies that stirred the hearts of young and old. [PAWN_pronoun] preserved the memory of Gondor’s glory in song and story.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Artistic>6</Artistic>
+      <Social>2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Artistic</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_ScoutOfTheBorders</defName>
+    <title>scout of the borders</title>
+    <titleShort>scout</titleShort>
+    <description>[PAWN_nameDef] ranged the wild lands beyond Gondor’s walls, watching for signs of enemy movement and guiding travelers through perilous country. [PAWN_pronoun] learned to read the land as others read a book.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Shooting>4</Shooting>
+      <Plants>3</Plants>
+      <Intellectual>1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_MerchantOfTheSevenLevels</defName>
+    <title>merchant of the Seven Levels</title>
+    <titleShort>merchant</titleShort>
+    <description>[PAWN_nameDef] traded wares from the lowest markets to the highest courts of Minas Tirith, mastering the arts of barter and persuasion. [PAWN_pronoun] knew every alley and noble house, and the secrets that passed between them.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>6</Social>
+      <Intellectual>2</Intellectual>
+      <Crafting>1</Crafting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_GardenerOfTheWhiteTree</defName>
+    <title>gardener of the White Tree</title>
+    <titleShort>gardener</titleShort>
+    <description>[PAWN_nameDef] was entrusted with the care of the sacred gardens surrounding the White Tree, tending rare blooms and ancient roots. The peace of green leaves and the hope of renewal shaped [PAWN_possessive] spirit.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Plants>6</Plants>
+      <Artistic>2</Artistic>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>PlantWork</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_MasterArmorer</defName>
+    <title>master armorer</title>
+    <titleShort>armorer</titleShort>
+    <description>[PAWN_nameDef] forged the shining mail and keen blades that armed Gondor’s defenders, blending Númenórean tradition with hard-won skill. [PAWN_pronoun] was renowned for craftsmanship and pride in every piece.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Crafting>6</Crafting>
+      <Construction>2</Construction>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Crafting</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_EnvoyToRohan</defName>
+    <title>envoy to Rohan</title>
+    <titleShort>envoy</titleShort>
+    <description>[PAWN_nameDef] rode across the green plains of Rohan, bearing messages and forging alliances between the realms of Men. [PAWN_pronoun] learned the customs of the Horse-lords and the weight of diplomacy.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>5</Social>
+      <Animals>2</Animals>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_LightkeeperOfTheBeacons</defName>
+    <title>lightkeeper of the beacons</title>
+    <titleShort>lightkeeper</titleShort>
+    <description>[PAWN_nameDef] tended the ancient beacon-fires atop Gondor’s hills, ever watchful for the call to arms. Through storm and darkness, [PAWN_pronoun] kept the flame alive, linking the fate of distant realms to the White City’s hope.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Construction>3</Construction>
+      <Intellectual>3</Intellectual>
+      <Plants>2</Plants>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Constructing</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+</Defs>

@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>LOTR - Men of the West</name>
+	<author>Galahad</author>
+	<url></url>
+	<description>
+		Adds a faction of Men inspired by Gondor from Tolkien's Lord of the Rings universe. This mod introduces the noble kingdom of Gondor with their distinctive architecture, units, and culture. Includes themed weapons, apparel, and building styles faithful to the lore of the White City and the kingdoms of Men. Requires Vanilla Factions Expanded Core for full functionality.
+	</description>
+
+	<packageId>LOTR.MenOfTheWest</packageId>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<modIconPath IgnoreIfNoMatchingField="True">UI/LOTR_Logo</modIconPath>
+
+	<loadBefore>
+	</loadBefore>
+
+	<loadAfter>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>Ludeon.RimWorld.Ideology</li>
+		<li>brrainz.harmony</li>
+		<li>UnlimitedHugs.HugsLib</li>
+		<li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+		<li>LOTR.Framework</li>
+	</loadAfter>
+
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+		<li>
+			<packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+			<displayName>Vanilla Expanded Framework</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steamWorkshopUrl>
+			<downloadUrl>https://github.com/Vanilla-Expanded/VanillaExpandedFramework</downloadUrl>
+		</li>
+		<li>
+			<packageId>LOTR.Framework</packageId>
+			<displayName>LOTR - Framework</displayName>
+		</li>
+	</modDependencies>
+
+	<incompatibleWith>
+	</incompatibleWith>
+
+</ModMetaData>

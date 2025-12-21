@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="LOTR_ApparelMakeableBase">
+		<defName>LOTR_Handwear_GondorBracersLeather</defName>
+		<label>gondor bracers</label>
+		<description>Simple and serviceable, these bracers are fashioned from toughened black leather, worn by scouts, archers, and footmen of lesser rank. Though unadorned, they are well-stitched and close-fitting, allowing ease of movement while shielding the forearm from glancing blows and the sting of bowstring alike.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Handwear/LOTR_Handwear_GondorBracersLeather</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<tradeability>Sellable</tradeability>
+		<generateCommonality>0.1</generateCommonality>
+		<stuffCategories>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>25</costStuffCount>
+		<statBases>
+			<MaxHitPoints>115</MaxHitPoints>
+			<WorkToMake>1000</WorkToMake>
+			<Mass>0.25</Mass>
+			<StuffEffectMultiplierArmor>0.18</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ShootingAccuracyPawn>2</ShootingAccuracyPawn>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Hands</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>LOTR_Handwear_GondorBracersLeather</li>
+				<li>MedievalBasic</li>
+				<li>MedievalAdvanced</li>
+				<li>MedievalMilitaryBasic</li>
+				<li>MedievalMilitaryDecent</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorBasicArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>3</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_ApparelMakeableBase">
+		<defName>LOTR_Handwear_GondorBracersSplinted</defName>
+		<label>splinted gloves</label>
+		<description>Crafted from leather reinforced with narrow steel plates bound in rows, these bracers offer greater protection without burdening the arm. Favored among the shield-bearing infantry of Minas Tirith, they speak of a people ever watchful, whose hands are never far from blade or hilt in the long twilight of Gondor’s war-worn years.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Handwear/LOTR_Handwear_GondorBracersSplinted</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<tradeability>Sellable</tradeability>
+		<generateCommonality>0.1</generateCommonality>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>25</costStuffCount>
+		<statBases>
+			<MaxHitPoints>115</MaxHitPoints>
+			<WorkToMake>4000</WorkToMake>
+			<Mass>0.5</Mass>
+			<StuffEffectMultiplierArmor>0.378</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>2.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<WorkSpeedGlobal>-0.05</WorkSpeedGlobal>
+			<ShootingAccuracyPawn>-2</ShootingAccuracyPawn>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Hands</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>LOTR_Handwear_GondorBracersSplinted</li>
+				<li>MedievalMilitaryBasic</li>
+				<li>MedievalMilitaryDecent</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorStandardArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_ApparelMakeableBase">
+		<defName>LOTR_Handwear_GondorBracersPlate</defName>
+		<label>plate gloves</label>
+		<description>Forged from polished steel and shaped with subtle grace, these bracers gleam beneath the sun like the walls of the White Tower. Worn by knights and captains, they bear a faint engraving of the White Tree along the outer curve — a mark not of pride, but of solemn duty. In them lies the weight of Gondor’s legacy, and the strength to uphold it.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Handwear/LOTR_Handwear_GondorBracersPlate</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<tradeability>Sellable</tradeability>
+		<generateCommonality>0.1</generateCommonality>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>35</costStuffCount>
+		<statBases>
+			<MaxHitPoints>140</MaxHitPoints>
+			<WorkToMake>6000</WorkToMake>
+			<Mass>1</Mass>
+			<StuffEffectMultiplierArmor>0.438</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>2.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<WorkSpeedGlobal>-0.1</WorkSpeedGlobal>
+			<ShootingAccuracyPawn>-4</ShootingAccuracyPawn>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Hands</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>LOTR_Handwear_GondorBracersPlate</li>
+				<li>MedievalMilitaryAdvanced</li>
+				<li>MedievalPrestigeCombatGear</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorAdvancedArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+	</ThingDef>
+
+</Defs>

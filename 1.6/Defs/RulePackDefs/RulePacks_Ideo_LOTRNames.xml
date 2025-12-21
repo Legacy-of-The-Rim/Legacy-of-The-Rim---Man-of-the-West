@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <RulePackDef>
+    <defName>LOTR_NamerIdeo_Gondor</defName>
+    <rulePack>
+      <rulesStrings>
+
+        <li>r_ideoName->Memory of The Valar</li>
+        <li>r_ideoName->Bulwark of The West</li>
+        <li>r_ideoName->Oath of The West</li>
+
+        <li>r_ideoAdjective->[keyDeity]ic</li>
+
+        <li>r_memberName->[keyDeity]ist</li>
+        <li>r_memberName->[keyDeity]ite</li>
+
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+</Defs>

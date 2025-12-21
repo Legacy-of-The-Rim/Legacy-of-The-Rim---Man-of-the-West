@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<GeneDef>
+		<defName>LOTR_DunedainAppearance</defName>
+		<label>dunedain appearance</label>
+		<description>Noble and refined physical appearance, including strong facial features and dark hair.</description>
+		<iconPath>UI/GeneIcons/Gene_DunedainAppearance</iconPath>
+		<displayCategory>Miscellaneous</displayCategory>
+		<displayOrderInCategory>256</displayOrderInCategory>
+		<biostatMet>4</biostatMet>
+		<hediffGiversCannotGive>
+			<li>Alzheimers</li>
+			<li>Dementia</li>
+		</hediffGiversCannotGive>
+	</GeneDef>
+</Defs>

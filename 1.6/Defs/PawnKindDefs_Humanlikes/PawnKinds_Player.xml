@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<PawnKindDef ParentName="BasePlayerPawnKind">
+		<defName>LOTR_GondorianColonist</defName>
+		<label>gondorian</label>
+		<race>Human</race>
+		<defaultFactionType>LOTR_PlayerGondorFaction</defaultFactionType>
+		<backstoryCategories>
+			<li>GondorHigh</li>
+		</backstoryCategories>
+		<chemicalAddictionChance>0.04</chemicalAddictionChance>
+
+		<apparelMoney>180~600</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_Footman</li>
+			<li>LOTR_Gondor_Watchman</li>
+			<li>Neolithic</li>
+		</apparelTags>
+
+		<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+		<techHediffsChance>0.0</techHediffsChance>
+		<initialResistanceRange>9~15</initialResistanceRange>
+
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+	</PawnKindDef>
+
+</Defs>

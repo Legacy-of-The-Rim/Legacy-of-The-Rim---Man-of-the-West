@@ -1,0 +1,291 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!-- Predefined colors are way better, do not use paintable -->
+
+	<TerrainDef Abstract="true" ParentName="FloorBase" Name="LOTR_GondorFloorBase">
+		<pollutionTintColor>(0.95, 0.95, 0.93, 1)</pollutionTintColor>
+		<isPaintable>false</isPaintable>
+
+		<statBases>
+			<WorkToBuild>5000</WorkToBuild>
+			<Beauty>4</Beauty>
+			<CleaningTimeFactor>0.8</CleaningTimeFactor>
+		</statBases>
+
+		<researchPrerequisites>
+			<li>Stonecutting</li>
+		</researchPrerequisites>
+		<tags>
+			<li>FineFloor</li>
+		</tags>
+		
+		<costList>
+			<BlocksMarble>20</BlocksMarble>
+		</costList>
+
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+
+		<uiOrder>2080</uiOrder>
+		<renderPrecedence>220</renderPrecedence>
+	</TerrainDef>
+
+	<!-- Pattern gondorian Floor-->
+
+	<TerrainDef Abstract="true" Name="LOTR_Floor_GondorPattern_Base" ParentName="LOTR_GondorFloorBase">
+		<description>Stonework set in repeating geometric patterns, crafted with care and adorned with subtle inlay. Built to impress in form as well as function.</description>
+		<designatorDropdown>LOTR_Floor_GondorPattern</designatorDropdown>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorPattern_Base">
+		<defName>LOTR_Floor_GondorPattern_Beige</defName>
+		<label>gondor beige tile</label>
+		<texturePath>Terrain/LOTR_GondorPatternTile_Beige</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorPattern_Base">
+		<defName>LOTR_Floor_GondorPattern_Blue</defName>
+		<label>gondor blue tile</label>
+		<texturePath>Terrain/LOTR_GondorPatternTile_Blue</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorPattern_Base">
+		<defName>LOTR_Floor_GondorPattern_Brown</defName>
+		<label>gondor brown tile</label>
+		<texturePath>Terrain/LOTR_GondorPatternTile_Brown</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorPattern_Base">
+		<defName>LOTR_Floor_GondorPattern_Green</defName>
+		<label>gondor green tile</label>
+		<texturePath>Terrain/LOTR_GondorPatternTile_Green</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorPattern_Base">
+		<defName>LOTR_Floor_GondorPattern_White</defName>
+		<label>gondor white tile</label>
+		<texturePath>Terrain/LOTR_GondorPatternTile_White</texturePath>
+	</TerrainDef>
+
+	<!-- Tile gondorian Floor-->
+
+	<TerrainDef Abstract="true" Name="LOTR_Floor_GondorSingleTile_Base" ParentName="LOTR_GondorFloorBase">
+		<description>Pale stone tiles set in a precise grid, joined with dark mortar. Crafted for strength and lasting form.</description>
+		<designatorDropdown>LOTR_Floor_GondorSingleTile</designatorDropdown>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorSingleTile_Base">
+		<defName>LOTR_Floor_GondorSingleTile_Beige</defName>
+		<label>gondor beige single tile</label>
+		<texturePath>Terrain/LOTR_GondorSingleTile_Beige</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorSingleTile_Base">
+		<defName>LOTR_Floor_GondorSingleTile_Blue</defName>
+		<label>gondor blue single tile</label>
+		<texturePath>Terrain/LOTR_GondorSingleTile_Blue</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorSingleTile_Base">
+		<defName>LOTR_Floor_GondorSingleTile_Brown</defName>
+		<label>gondor brown single tile</label>
+		<texturePath>Terrain/LOTR_GondorSingleTile_Brown</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorSingleTile_Base">
+		<defName>LOTR_Floor_GondorSingleTile_Green</defName>
+		<label>gondor green single tile</label>
+		<texturePath>Terrain/LOTR_GondorSingleTile_Green</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorSingleTile_Base">
+		<defName>LOTR_Floor_GondorSingleTile_White</defName>
+		<label>gondor white single tile</label>
+		<texturePath>Terrain/LOTR_GondorSingleTile_White</texturePath>
+	</TerrainDef>
+
+	<!-- Horizontal gondorian Floor-->
+
+	<TerrainDef Abstract="true" Name="LOTR_Floor_GondorHorizontal_Base" ParentName="LOTR_GondorFloorBase">
+		<description>Pale stone tiles set in a precise grid, joined with dark mortar. Crafted for strength and lasting form.</description>
+		<designatorDropdown>LOTR_Floor_GondorHorizontal</designatorDropdown>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorHorizontal_Base">
+		<defName>LOTR_Floor_GondorHorizontal_Beige</defName>
+		<label>gondor beige horizontal tile</label>
+		<texturePath>Terrain/LOTR_GondorHorizontalTile_Beige</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorHorizontal_Base">
+		<defName>LOTR_Floor_GondorHorizontal_Blue</defName>
+		<label>gondor blue horizontal tile</label>
+		<texturePath>Terrain/LOTR_GondorHorizontalTile_Blue</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorHorizontal_Base">
+		<defName>LOTR_Floor_GondorHorizontal_Brown</defName>
+		<label>gondor brown horizontal tile</label>
+		<texturePath>Terrain/LOTR_GondorHorizontalTile_Brown</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorHorizontal_Base">
+		<defName>LOTR_Floor_GondorHorizontal_Green</defName>
+		<label>gondor green horizontal tile</label>
+		<texturePath>Terrain/LOTR_GondorHorizontalTile_Green</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorHorizontal_Base">
+		<defName>LOTR_Floor_GondorHorizontal_White</defName>
+		<label>gondor white horizontal tile</label>
+		<texturePath>Terrain/LOTR_GondorHorizontalTile_White</texturePath>
+	</TerrainDef>
+
+	<!-- Vertical gondorian Floor-->
+
+	<TerrainDef Abstract="true" Name="LOTR_Floor_GondorVertical_Base" ParentName="LOTR_GondorFloorBase">
+		<description>Pale stone tiles set in a precise grid, joined with dark mortar. Crafted for strength and lasting form.</description>
+		<designatorDropdown>LOTR_Floor_GondorVertical</designatorDropdown>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorVertical_Base">
+		<defName>LOTR_Floor_GondorVertical_Beige</defName>
+		<label>gondor beige vertical tile</label>
+		<texturePath>Terrain/LOTR_GondorVerticalTile_Beige</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorVertical_Base">
+		<defName>LOTR_Floor_GondorVertical_Blue</defName>
+		<label>gondor blue vertical tile</label>
+		<texturePath>Terrain/LOTR_GondorVerticalTile_Blue</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorVertical_Base">
+		<defName>LOTR_Floor_GondorVertical_Brown</defName>
+		<label>gondor brown vertical tile</label>
+		<texturePath>Terrain/LOTR_GondorVerticalTile_Brown</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorVertical_Base">
+		<defName>LOTR_Floor_GondorVertical_Green</defName>
+		<label>gondor green vertical tile</label>
+		<texturePath>Terrain/LOTR_GondorVerticalTile_Green</texturePath>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorVertical_Base">
+		<defName>LOTR_Floor_GondorVertical_White</defName>
+		<label>gondor white vertical tile</label>
+		<texturePath>Terrain/LOTR_GondorVerticalTile_White</texturePath>
+	</TerrainDef>
+
+	<!-- Stone pavement-->
+
+	<TerrainDef Abstract="True" Name="LOTR_Floor_GondorStonePavement" ParentName="FloorBase" >
+		<renderPrecedence>220</renderPrecedence>
+		<description>Light stone slabs laid in even rows, their surface weathered and pale. Crafted for strength beneath many steps.</description>
+		<texturePath>Terrain/LOTR_GondorStonePavement</texturePath>
+		<isPaintable>true</isPaintable>
+		<statBases>
+			<WorkToBuild>1100</WorkToBuild>
+			<Beauty>1</Beauty>
+			<CleaningTimeFactor>0.8</CleaningTimeFactor>
+		</statBases>
+		<designatorDropdown>LOTR_Floor_GondorStonePavement</designatorDropdown>
+		<researchPrerequisites>
+			<li>Stonecutting</li>
+		</researchPrerequisites>
+		<constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+		<uiOrder>2060</uiOrder>
+	</TerrainDef>
+	
+	<TerrainDef ParentName="LOTR_Floor_GondorStonePavement">
+		<defName>LOTR_Floor_GondorStonePavement_Sandstone</defName>
+		<label>gondor pavement sandstone tile</label>
+		<color>(126,104,94)</color>
+		<costList>
+			<BlocksSandstone>4</BlocksSandstone>
+		</costList>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorStonePavement">
+		<defName>LOTR_Floor_GondorStonePavement_Granite</defName>
+		<label>gondor pavement granite tile</label>
+		<color>(105,95,97)</color>
+		<costList>
+			<BlocksGranite>4</BlocksGranite>
+		</costList>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorStonePavement">
+		<defName>LOTR_Floor_GondorStonePavement_Limestone</defName>
+		<label>gondor pavement limestone tile</label>
+		<color>(158,153,135)</color>
+		<costList>
+			<BlocksLimestone>4</BlocksLimestone>
+		</costList>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorStonePavement">
+		<defName>LOTR_Floor_GondorStonePavement_Slate</defName>
+		<label>gondor pavement slate tile</label>
+		<color>(100,100,100)</color>
+		<costList>
+			<BlocksSlate>4</BlocksSlate>
+	</costList>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorStonePavement">
+		<defName>LOTR_Floor_GondorStonePavement_Marble</defName>
+		<label>gondor pavement marble tile</label>
+		<color>(132,135,132)</color>
+		<costList>
+			<BlocksMarble>4</BlocksMarble>
+		</costList>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorStonePavement">
+		<defName>LOTR_Floor_GondorStonePavement_BrightMarble</defName>
+		<label>gondor pavement bright marble tile</label>
+		<color>(218,218,218)</color>
+		<costList>
+			<BlocksMarble>4</BlocksMarble>
+		</costList>
+	</TerrainDef>
+
+	<TerrainDef ParentName="LOTR_Floor_GondorStonePavement">
+		<defName>LOTR_Floor_GondorStonePavement_Clay</defName>
+		<label>gondor pavement clay tile</label>
+		<color>(132, 99, 81)</color>
+		<costList>
+			<BlocksMarble>4</BlocksMarble>
+		</costList>
+	</TerrainDef>
+
+	<!-- Wooden Floor-->
+
+	<TerrainDef Abstract="True" ParentName="FloorBase" Name="LOTR_Floor_WoodFloorBase">
+		<renderPrecedence>250</renderPrecedence>
+		<description>Wood plank flooring for that warm, homey feeling. While it is quick to lay, it is also very flammable.</description>
+		<texturePath>Terrain/LOTR_WoodenFloor</texturePath>
+		<burnedDef>BurnedWoodPlankFloor</burnedDef>
+		<pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughLinearBurn</pollutionShaderType>
+		<pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+		<pollutionColor>(1, 1, 1, 1)</pollutionColor>
+		<isPaintable>true</isPaintable>
+		<statBases>
+			<WorkToBuild>85</WorkToBuild>
+			<Flammability>0.22</Flammability>
+		</statBases>
+		<constructEffect>ConstructWood</constructEffect>
+		<designatorDropdown>LOTR_Floor_WoodFloor</designatorDropdown>
+		<uiOrder>2001</uiOrder>
+	</TerrainDef>
+	
+	<TerrainDef ParentName="LOTR_Floor_WoodFloorBase">
+		<defName>LOTR_Floor_WoodFloor_Wood</defName>
+		<label>wood floor</label>
+		<color>(108,78,55)</color>
+		<costList>
+			<WoodLog>3</WoodLog>
+		</costList>
+	</TerrainDef>
+</Defs>

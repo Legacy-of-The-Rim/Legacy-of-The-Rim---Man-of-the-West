@@ -1,0 +1,608 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!--======================= Royal Furniture ==============================-->
+
+
+	<ThingDef ParentName="LOTR_FurnitureWithQualityBase">
+		<defName>LOTR_StewardThrone</defName>
+		<label>gondor steward throne</label>
+		<description>A solemn seat of black marble, unadorned and austere, reflecting the burden of rule without crown. It stands beneath no banner but the weight of duty, cold and still in the shadow of kingship.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/LOTR_StewardThrone</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(3,3)</drawSize>
+			<shadowData>
+				<volume>(0.5,0.35,0.4)</volume>
+			</shadowData>
+			<damageData>
+				<rect>(0.2,0,2, 0.6, 0.6)</rect>
+			</damageData>
+		</graphicData>
+		<uiIconScale>0.75</uiIconScale>
+		<altitudeLayer>Building</altitudeLayer>
+		<statBases>
+			<MaxHitPoints>150</MaxHitPoints>
+			<WorkToBuild>22000</WorkToBuild>
+			<Mass>40</Mass>
+			<Flammability>1.0</Flammability>
+			<Beauty>45</Beauty>
+			<Comfort>0.95</Comfort>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+		</statBases>
+		<stuffCategories>
+			<li>Stony</li>
+		</stuffCategories>
+		<costStuffCount>125</costStuffCount>
+		<pathCost>30</pathCost>
+		<fillPercent>0.40</fillPercent>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<building>
+			<isSittable>true</isSittable>
+			<paintable>true</paintable>
+			<destroySound>BuildingDestroyed_Soft_Small</destroySound>
+		</building>
+		<socialPropernessMatters>true</socialPropernessMatters>
+		<thingSetMakerTags>
+			<li>RewardStandardQualitySuper</li>
+		</thingSetMakerTags>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_FurnitureWithQualityBase">
+		<defName>LOTR_GondorKingThrone</defName>
+		<label>gondor king throne</label>
+		<description>A throne of white stone, hewn from marble veined with silver. Though simple in shape, it carries the weight of ancient lineage, awaiting the rightful heir to sit where no one has for long years.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/LOTR_GondorKingThrone</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(3,3)</drawSize>
+			<shadowData>
+				<volume>(0.5,0.35,0.4)</volume>
+			</shadowData>
+			<damageData>
+				<rect>(0.2,0,2, 0.6, 0.6)</rect>
+			</damageData>
+		</graphicData>
+		<uiIconScale>0.75</uiIconScale>
+		<altitudeLayer>Building</altitudeLayer>
+		<statBases>
+			<MaxHitPoints>150</MaxHitPoints>
+			<WorkToBuild>22000</WorkToBuild>
+			<Mass>40</Mass>
+			<Flammability>1.0</Flammability>
+			<Beauty>45</Beauty>
+			<Comfort>0.95</Comfort>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+		</statBases>
+		<stuffCategories>
+			<li>Stony</li>
+		</stuffCategories>
+		<costStuffCount>125</costStuffCount>
+		<pathCost>30</pathCost>
+		<fillPercent>0.40</fillPercent>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<building>
+			<isSittable>true</isSittable>
+			<paintable>true</paintable>
+			<destroySound>BuildingDestroyed_Soft_Small</destroySound>
+		</building>
+		<socialPropernessMatters>true</socialPropernessMatters>
+		<thingSetMakerTags>
+			<li>RewardStandardQualitySuper</li>
+		</thingSetMakerTags>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+
+
+	<ThingDef ParentName="LOTR_FurnitureWithQualityBase">
+		<defName>LOTR_GondorNobleBookshelf</defName>
+		<label>gondor noble bookshelf</label>
+		<description>A finely crafted shelf of dark-stained wood, carved in quiet elegance. Upon its tiers rest tomes of lore, records of lineages, and the writings of stewards long passed.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorNobleBookshelf</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>3</drawSize>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<thingClass>Building</thingClass>
+		<uiIconScale>0.65</uiIconScale>
+		<uiIconOffset>(0, 0.15)</uiIconOffset>
+		<size>(1,1)</size>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<castEdgeShadows>true</castEdgeShadows>
+		<fillPercent>0.6</fillPercent>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<canOverlapZones>false</canOverlapZones>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<thingCategories>
+			<li>BuildingsMisc</li>
+		</thingCategories>
+		<statBases>
+			<MaxHitPoints>140</MaxHitPoints>
+			<WorkToBuild>14500</WorkToBuild>
+			<Mass>45</Mass>
+			<Flammability>1.0</Flammability>
+			<Beauty>30</Beauty>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+		</statBases>
+		<pathCost>50</pathCost>
+		<costList>
+			<Gold>40</Gold>
+		</costList>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+		<costStuffCount>80</costStuffCount>
+		<comps>
+			<li Class="CompProperties_Facility">
+				<statOffsets>
+					<ResearchSpeedFactor>0.075</ResearchSpeedFactor>
+				</statOffsets>
+				<maxDistance>5</maxDistance>
+				<maxSimultaneous>2</maxSimultaneous>
+			</li>
+		</comps>
+		<placeWorkers>
+			<li>PlaceWorker_ShowFacilitiesConnections</li>
+		</placeWorkers>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_TableGatherSpotBase">
+		<defName>LOTR_GondorNobleTable2x4c</defName>
+		<label>gondor noble table (2x4)</label>
+		<description>A broad marble table, smooth and cold to the touch, edged in golden trim. Fit for councils or feasts, it bears the mark of Gondor’s grace: enduring, refined, and without excess.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorNobleTable2x3</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(4,5)</drawSize>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+			</damageData>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>150</MaxHitPoints>
+			<WorkToBuild>35000</WorkToBuild>
+			<Mass>25</Mass>
+			<Flammability>1.0</Flammability>
+			<Beauty>50</Beauty>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">30</StyleDominance>
+		</statBases>
+		<size>(2,4)</size>
+		<costStuffCount>95</costStuffCount>
+		<costList>
+			<Gold>150</Gold>
+		</costList>
+		<building>
+			<buildingSizeCategory>Medium</buildingSizeCategory>
+		</building>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+
+<ThingDef ParentName="LOTR_FurnitureWithQualityBase">
+		<defName>LOTR_GondorNobleWarderobe</defName>
+		<label>gondor noble warderobe</label>
+		<description>A tall, stately cabinet of polished wood, set with iron hinges and silver handles. Within rest the garments of highborn men — cloaks, surcoats, and robes folded with care and memory.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorNobleWarderobe</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>3</drawSize>
+		</graphicData>
+		<thingClass>Building</thingClass>
+		<uiIconScale>0.65</uiIconScale>
+		<uiIconOffset>(0, 0.15)</uiIconOffset>
+		<size>(1,1)</size>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<castEdgeShadows>true</castEdgeShadows>
+		<fillPercent>0.6</fillPercent>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<canOverlapZones>false</canOverlapZones>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<thingCategories>
+			<li>BuildingsMisc</li>
+		</thingCategories>
+		<statBases>
+			<MaxHitPoints>140</MaxHitPoints>
+			<WorkToBuild>14500</WorkToBuild>
+			<Mass>45</Mass>
+			<Flammability>1.0</Flammability>
+			<Beauty>30</Beauty>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+		</statBases>
+		<pathCost>50</pathCost>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+		<costStuffCount>50</costStuffCount>
+		<costList>
+			<Gold>30</Gold>
+		</costList>
+		<comps>
+			<li Class="CompProperties_Facility">
+				<statOffsets>
+					<Comfort>0.1</Comfort>
+				</statOffsets>
+				<maxDistance>5</maxDistance>
+				<maxSimultaneous>1</maxSimultaneous>
+			</li>
+		</comps>
+		<placeWorkers>
+			<li>PlaceWorker_ShowFacilitiesConnections</li>
+		</placeWorkers>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_TableBase">
+		<defName>LOTR_GondorNobleEndTable</defName>
+		<label>gondor noble end table</label>
+		<description>A small side table of stone or hardwood, its surface polished and rimmed with subtle carvings. Meant to stand quietly beside bed or chair, holding the weight of candle or book.</description>
+		<surfaceType>Item</surfaceType>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorNobleEndTable</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shadowData>
+				<volume>(0.3, 0.6, 0.3)</volume>
+			</shadowData>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>75</MaxHitPoints>
+			<WorkToBuild>10000</WorkToBuild>
+			<Mass>5</Mass>
+			<Flammability>1.0</Flammability>
+			<Beauty>30</Beauty>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+		</statBases>
+		<placeWorkers>
+			<li>PlaceWorker_ShowFacilitiesConnections</li>
+		</placeWorkers>
+		<pathCost>30</pathCost>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<costStuffCount>30</costStuffCount>
+		<costList>
+			<Gold>20</Gold>
+		</costList>
+		<comps>
+			<li Class="CompProperties_Facility">
+				<statOffsets>
+					<Comfort>0.1</Comfort>
+				</statOffsets>
+				<maxSimultaneous>1</maxSimultaneous>
+				<mustBePlacedAdjacentCardinalToBedHead>true</mustBePlacedAdjacentCardinalToBedHead>
+			</li>
+		</comps>
+		<staticSunShadowHeight>0</staticSunShadowHeight>
+		<castEdgeShadows>false</castEdgeShadows>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_ArtableFurnitureBase">
+		<defName>LOTR_GondorNobleDresser</defName>
+		<label>gondor noble dresser</label>
+		<description>A solid, low-built chest with drawers of dark wood and silver pulls. Though plain in form, its craftsmanship is precise — a reflection of quiet wealth and ordered lives.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorNobleDresser</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(2,1)</drawSize>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+			</damageData>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<fillPercent>0.4</fillPercent>
+		<castEdgeShadows>true</castEdgeShadows>
+		<pathCost>42</pathCost>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Woody</li>
+			<li>Stony</li>
+		</stuffCategories>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<costStuffCount>50</costStuffCount>
+		<costList>
+			<Gold>40</Gold>
+		</costList>
+		<statBases>
+			<MaxHitPoints>130</MaxHitPoints>
+			<Mass>25</Mass>
+			<WorkToBuild>24000</WorkToBuild>
+			<Flammability>1.0</Flammability>
+			<Beauty>5</Beauty>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+		</statBases>
+		<size>(2,1)</size>
+		<designationHotKey>Misc12</designationHotKey>
+		<staticSunShadowHeight>0.5</staticSunShadowHeight>
+		<surfaceType>Item</surfaceType>
+		<canOverlapZones>false</canOverlapZones>
+		<placeWorkers>
+			<li>PlaceWorker_ShowFacilitiesConnections</li>
+		</placeWorkers>
+		<comps>
+			<li Class="CompProperties_Facility">
+				<statOffsets>
+					<Comfort>0.10</Comfort>
+				</statOffsets>
+				<maxSimultaneous>1</maxSimultaneous>
+				<maxDistance>6</maxDistance>
+			</li>
+		</comps>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+
+
+	<!--======================= Noble beds ==============================-->
+
+
+
+	<ThingDef Abstract="True" Name="LOTR_NobleBedBase" ParentName="SansComfortBedBase">
+		<designationCategory>LOTR_SimpleFurniture</designationCategory>
+		<statBases>
+			<Comfort>0.8</Comfort>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">5</StyleDominance>
+		</statBases>
+		<comps>
+			<li Class="CompProperties_AffectedByFacilities">
+				<linkableFacilities>
+					<li>LOTR_GondorNobleWarderobe</li>
+					<li>LOTR_GondorNobleDresser</li>
+					<li>LOTR_GondorNobleEndTable</li>
+					<li>LOTR_NobleChest1x1c</li>
+					<li>LOTR_NobleChest2x1c</li>
+				</linkableFacilities>
+			</li>
+		</comps>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_SimpleFurniture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+
+	<ThingDef ParentName="LOTR_NobleBedBase">
+		<defName>LOTR_GondorNobleBed</defName>
+		<label>gondor noble bed</label>
+		<description>A single bed of strong timber, its frame simple yet proud. Upon it lies a blanket of midnight black, embroidered with stars in silver thread, like the sky above the White City.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorNobleBed</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(3,3)</drawSize>
+			<damageData>
+				<rect>(0,0.05,1,1.95)</rect>
+			</damageData>
+		</graphicData>
+		<size>(1,2)</size>
+		<thingSetMakerTags>
+			<li>RewardStandardQualitySuper</li>
+		</thingSetMakerTags>
+		<statBases>
+			<MaxHitPoints>140</MaxHitPoints>
+			<Beauty>35</Beauty>
+			<WorkToBuild>6250</WorkToBuild>
+			<Mass>30</Mass>
+			<BedRestEffectiveness>1.05</BedRestEffectiveness>
+			<Comfort>0.85</Comfort>
+		</statBases>
+		<costStuffCount>50</costStuffCount>
+		<costList>
+			<Silver>25</Silver>
+			<Steel>30</Steel>
+			<Cloth>50</Cloth>
+		</costList>
+		<constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+		<uiOrder>2010</uiOrder>
+		<building>
+			<paintable>true</paintable>
+		</building>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+
+	<ThingDef ParentName="LOTR_NobleBedBase">
+		<defName>LOTR_GondorNobleBedDouble</defName>
+		<label>gondor noble double bed</label>
+		<description>A wide bed of heavy oak, fit for lord and lady alike. Its black bedding is stitched with constellations, a silent nod to the heavens under which Gondor keeps watch.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorNobleBedDouble</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(4.1,4.1)</drawSize>
+			<damageData>
+				<rect>(0,0.05,2,1.95)</rect>
+			</damageData>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToBuild>12500</WorkToBuild>
+			<Mass>50</Mass>
+			<Beauty>35</Beauty>
+			<BedRestEffectiveness>1.05</BedRestEffectiveness>
+			<Comfort>0.85</Comfort>
+		</statBases>
+		<size>(2,2)</size>
+		<costStuffCount>100</costStuffCount>
+		<costList>
+			<Silver>40</Silver>
+			<Steel>50</Steel>
+			<Cloth>80</Cloth>
+		</costList>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<leaveResourcesWhenKilled>True</leaveResourcesWhenKilled>
+		<building>
+			<paintable>true</paintable>
+		</building>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_VanillaShelfBase">
+		<defName>LOTR_NobleChest1x1c</defName>
+		<label>gondor noble chest (1x1)</label>
+		<description>A small, square chest bound in iron, with a lock. Meant for coin, letters, or relics kept close.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorNobleChest1x1</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<Mass>10</Mass>
+			<WorkToBuild>600</WorkToBuild>
+			<Flammability>0.0</Flammability>
+			<Beauty>30</Beauty>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+		</statBases>
+		<size>(1,1)</size>
+		<designationCategory>LOTR_SimpleFurniture</designationCategory>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<stuffCategories Inherit="false">
+			<li>Woody</li>
+		</stuffCategories>
+		<costStuffCount>20</costStuffCount>
+		<costList>
+			<Steel>20</Steel>
+			<Gold>10</Gold>
+		</costList>
+		<comps>
+			<li Class="CompProperties_Facility">
+				<statOffsets>
+					<Comfort>0.1</Comfort>
+				</statOffsets>
+				<maxSimultaneous>1</maxSimultaneous>
+				<maxDistance>6</maxDistance>
+			</li>
+		</comps>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_GondorNobleArchitecture</li>
+			<li>LOTR_Smithing</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_VanillaShelfBase">
+		<defName>LOTR_NobleChest2x1c</defName>
+		<label>gondor noble chest (2x1)</label>
+		<description>A long, low chest of reinforced wood, set with metal corners and a deep latch.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorNobleChest2x1</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(3,3)</drawSize>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<Mass>20</Mass>
+			<WorkToBuild>900</WorkToBuild>
+			<Flammability>0.0</Flammability>
+			<Beauty>40</Beauty>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+		</statBases>
+		<size>(2,1)</size>
+		<designationCategory>LOTR_SimpleFurniture</designationCategory>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<stuffCategories Inherit="false">
+			<li>Woody</li>
+		</stuffCategories>
+		<costStuffCount>40</costStuffCount>
+		<costList>
+			<Steel>40</Steel>
+			<Gold>20</Gold>
+		</costList>
+		<comps>
+			<li Class="CompProperties_Facility">
+				<statOffsets>
+					<Comfort>0.1</Comfort>
+				</statOffsets>
+				<maxSimultaneous>1</maxSimultaneous>
+				<maxDistance>6</maxDistance>
+			</li>
+		</comps>
+		<researchPrerequisites Inherit="False">
+			<li>Smithing</li>
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_FurnitureWithQualityBase">
+		<defName>LOTR_GondorNobleChair</defName>
+		<label>gondor noble chair</label>
+		<description>A high-backed chair of polished wood or carved stone, offered in both form and function. Its lines are clean, its seat firm — fit for council halls, chambers, or silent contemplation.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorNobleChair</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(2.5,2.5)</drawSize>
+			<shadowData>
+				<volume>(0.5,0.35,0.4)</volume>
+			</shadowData>
+			<damageData>
+				<rect>(0.2,0,2, 0.6, 0.6)</rect>
+			</damageData>
+		</graphicData>
+		<uiIconScale>0.75</uiIconScale>
+		<altitudeLayer>Building</altitudeLayer>
+		<statBases>
+			<MaxHitPoints>150</MaxHitPoints>
+			<WorkToBuild>22000</WorkToBuild>
+			<Mass>40</Mass>
+			<Flammability>1.0</Flammability>
+			<Beauty>45</Beauty>
+			<Comfort>0.95</Comfort>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+		</statBases>
+		<stuffCategories>
+			<li>Woody</li>
+			<li>Stony</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>125</costStuffCount>
+		<pathCost>30</pathCost>
+		<fillPercent>0.40</fillPercent>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<building>
+			<isSittable>true</isSittable>
+			<paintable>true</paintable>
+			<destroySound>BuildingDestroyed_Soft_Small</destroySound>
+		</building>
+		<socialPropernessMatters>true</socialPropernessMatters>
+		<thingSetMakerTags>
+			<li>RewardStandardQualitySuper</li>
+		</thingSetMakerTags>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+</Defs>

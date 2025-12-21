@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- ===== Leather Boots ===== -->
+	<ThingDef ParentName="LOTR_ApparelMakeableBase">
+		<defName>LOTR_Footwear_BootsLeather</defName>
+		<label>boots</label>
+		<description>Simple and well-worn, these boots are fashioned from toughened hide, laced tightly for long marches across road and field. Though they offer little defense, they grant quiet steps and enduring comfort to those who travel far.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Footwear/LOTR_Footwear_BootsLeather</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<tradeability>Sellable</tradeability>
+		<generateCommonality>0.1</generateCommonality>
+		<stuffCategories>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>25</costStuffCount>
+		<statBases>
+			<MaxHitPoints>115</MaxHitPoints>
+			<WorkToMake>1000</WorkToMake>
+			<Mass>0.25</Mass>
+			<StuffEffectMultiplierArmor>0.18</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>0.05</MoveSpeed>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Feet</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>LOTR_Footwear_BootsLeather</li>
+				<li>MedievalBasic</li>
+				<li>MedievalAdvanced</li>
+				<li>MedievalMilitaryBasic</li>
+				<li>MedievalMilitaryDecent</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorBasicArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>6</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+	</ThingDef>
+
+	<!-- ===== Splinted Boots ===== -->
+	<ThingDef ParentName="LOTR_ApparelMakeableBase">
+		<defName>LOTR_Footwear_BootsSplinted</defName>
+		<label>splinted boots</label>
+		<description>Reinforced with bands of metal over hardened leather, these boots offer sturdy protection without forsaking mobility. Favoured by soldiers who must move swiftly while risking steel beneath their feet.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Footwear/LOTR_Footwear_BootsSplinted</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<tradeability>Sellable</tradeability>
+		<generateCommonality>0.1</generateCommonality>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>35</costStuffCount>
+		<statBases>
+			<MaxHitPoints>115</MaxHitPoints>
+			<WorkToMake>4000</WorkToMake>
+			<Mass>0.5</Mass>
+			<StuffEffectMultiplierArmor>0.378</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>2.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.05</MoveSpeed>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Feet</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>LOTR_Footwear_BootsSplinted</li>
+				<li>MedievalMilitaryBasic</li>
+				<li>MedievalMilitaryDecent</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorStandardArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+	</ThingDef>
+
+	<!-- ===== Plate Boots ===== -->
+	<ThingDef ParentName="LOTR_ApparelMakeableBase">
+		<defName>LOTR_Footwear_BootsPlate</defName>
+		<label>plate boots</label>
+		<description>Heavy boots of forged metal, shaped to guard the foot and shin in the press of battle. Though weighty, they are a shield unto themselves — built for those who stand firm where the fight is fiercest.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Footwear/LOTR_Footwear_BootsPlate</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<tradeability>Sellable</tradeability>
+		<generateCommonality>0.1</generateCommonality>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>45</costStuffCount>
+		<statBases>
+			<MaxHitPoints>140</MaxHitPoints>
+			<WorkToMake>6000</WorkToMake>
+			<Mass>1</Mass>
+			<StuffEffectMultiplierArmor>0.438</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>2.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.1</MoveSpeed>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Feet</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>LOTR_Footwear_BootsPlate</li>
+				<li>MedievalMilitaryAdvanced</li>
+				<li>MedievalPrestigeCombatGear</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorAdvancedArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>10</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+	</ThingDef>
+
+</Defs>

@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!--============================== Base ==============================-->
+	<ThingDef ParentName="BuildingBase" Name="LOTR_FurnitureBaseRug" Abstract="True">
+		<altitudeLayer>FloorCoverings</altitudeLayer>
+		<wipesPlants>true</wipesPlants>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<thingCategories>
+			<li>BuildingsFurniture</li>
+		</thingCategories>
+		<designationCategory>Floors</designationCategory>
+		<selectable>true</selectable>
+		<useHitPoints>true</useHitPoints>
+    	<defaultPlacingRot>South</defaultPlacingRot>
+		<blocksAltitudes>
+			<li>FloorCoverings</li>
+		</blocksAltitudes>
+		<building>
+			<isEdifice>false</isEdifice>
+		</building>
+		<rotatable>true</rotatable>
+		
+		<researchPrerequisites>
+			<li>LOTR_Tailoring</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+	<!-- Textile Rug Base -->
+	<ThingDef ParentName="LOTR_FurnitureBaseRug" Name="LOTR_TextileRugBase" Abstract="True">
+		<recipeMaker>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+
+			<effectWorking>Tailor</effectWorking>
+			<soundWorking>Recipe_Tailor</soundWorking>
+			
+			<recipeUsers>
+				<li>HandTailoringBench</li>
+				<li>ElectricTailoringBench</li>
+				<li>LOTR_Workbench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<comps>
+			<li>
+				<compClass>CompQuality</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--============================== Craftable Rugs ==============================-->
+	<!-- Noble Rugs -->
+	<!-- Base -->
+	<ThingDef ParentName="LOTR_TextileRugBase" Name="LOTR_RugNobleBase" Abstract="True">
+		<researchPrerequisites>
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_RugNobleBase" Name="LOTR_GondorRugPatternBase" Abstract="True">
+		<defName>LOTR_GondorRugPatternBlue2x3c</defName>
+		<label>gondor blue pattern rug (2x3)</label>
+		<description>A woven cloth laid upon stone or wood, bringing warmth and quiet to hall or chamber.</description>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorRugPatternBlue2x3</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(2,3)</drawSize>
+		</graphicData>
+		<statBases>
+			<WorkToMake>18000</WorkToMake>
+			<Beauty>36</Beauty>
+			<Mass>9</Mass>
+		</statBases>
+		<costList>
+			<Cloth>150</Cloth>
+			<Gold>18</Gold>
+		</costList>
+		<size>(2,3)</size>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_GondorRugPatternBase">
+		<defName>LOTR_GondorRugPatternRed2x3c</defName>
+		<label>gondor red pattern rug (2x3)</label>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorRugPatternRed2x3</texPath>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_GondorRugPatternBase">
+		<defName>LOTR_GondorRugPatternGrey2x3c</defName>
+		<label>gondor grey pattern rug (2x3)</label>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorRugPatternGrey2x3</texPath>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_GondorRugPatternBase">
+		<defName>LOTR_GondorRugStarsBlue2x3c</defName>
+		<label>gondor blue stars rug (2x3)</label>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorRugStarsBlue2x3</texPath>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_GondorRugPatternBase">
+		<defName>LOTR_GondorRugStarsRed2x3c</defName>
+		<label>gondor red stars rug (2x3)</label>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorRugStarsRed2x3</texPath>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_GondorRugPatternBase">
+		<defName>LOTR_GondorRugStarsGrey2x3c</defName>
+		<label>gondor grey stars rug (2x3)</label>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Noble/LOTR_GondorRugStarsGrey2x3</texPath>
+		</graphicData>
+	</ThingDef>
+
+</Defs>

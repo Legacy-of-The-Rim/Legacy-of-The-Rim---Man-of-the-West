@@ -1,0 +1,610 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<PawnKindDef Name="LOTR_GondorPawnKindBase" Abstract="True">
+		<race>Human</race>
+		<defaultFactionType>LOTR_Gondor</defaultFactionType>
+		<backstoryCategories>
+			<li>GondorHigh</li>
+		</backstoryCategories>
+		<minGenerationAge>21</minGenerationAge>
+		<maxGenerationAge>70</maxGenerationAge>
+		<chemicalAddictionChance>0.05</chemicalAddictionChance>
+		<invNutrition>2.55</invNutrition>
+		<invFoodDef>MealSimple</invFoodDef>
+		<apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+		<apparelIgnorePollution>true</apparelIgnorePollution>
+		<disallowedTraits>
+			<li>Wimp</li>
+			<li>Nudist</li>
+		</disallowedTraits>
+	</PawnKindDef>
+
+
+	<!-- Low-tier - merchant, squire -->
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Medieval_Merchant</defName>
+		<label>merchant</label>
+		<combatPower>40</combatPower>
+		<trader>true</trader>
+		<isFighter>false</isFighter>
+		<gearHealthRange>
+			<min>1</min>
+			<max>1</max>
+		</gearHealthRange>
+		<apparelMoney>400~700</apparelMoney>
+		<apparelRequired>
+			<li>LOTR_Gondor_FootmanChainmail</li>
+			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelRequired>
+		<weaponMoney>250~400</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_SwordFootman</li>
+		</weaponTags>
+		<modExtensions Inherit="False" />
+		<initialWillRange>1~3</initialWillRange>
+		<initialResistanceRange>5~9</initialResistanceRange>
+	</PawnKindDef>
+
+
+	<!-- ===== Soldiers ===== -->
+
+
+	<!-- ========================= TIER 1 ================================ -->
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_Militiaman</defName>
+		<label>militiaman</label>
+		<combatPower>35</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<isFighter>true</isFighter>
+		<gearHealthRange>0.6~2</gearHealthRange>
+		<apparelMoney>300~500</apparelMoney>
+		<apparelRequired>
+			<li>LOTR_Gondor_WatchmanMail</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelRequired>
+		<weaponMoney>150~200</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_SwordFootman</li>
+		</weaponTags>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>10~182</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>4~7</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_Footman</defName>
+		<label>footman</label>
+		<combatPower>60</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<isFighter>true</isFighter>
+		<gearHealthRange>0.6~2</gearHealthRange>
+		<apparelMoney>600~800</apparelMoney>
+		<apparelRequired>
+			<li>LOTR_Gondor_FootmanChainmail</li>
+			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Shield_GondorB</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelRequired>
+		<weaponMoney>150~300</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_SwordFootman</li>
+		</weaponTags>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>14~22</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>6~9</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_Watchman</defName>
+		<label>watchman</label>
+		<combatPower>60</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<!--itemQuality>Good</itemQuality-->
+		<!--isFighter>true</isFighter-->
+		<gearHealthRange>0.6~2</gearHealthRange>
+		<apparelMoney>600~800</apparelMoney>
+		<apparelRequired>
+			<li>LOTR_Gondor_WatchmanMail</li>
+			<li>LOTR_Gondor_WatchmanHood</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelRequired>
+		<weaponMoney>150~300</weaponMoney>
+		<weaponTags>
+			<li>LOTR_Gondor_Warbow</li>
+			<li>LOTR_MeleeWeapon_Gondor_SwordFootman</li>
+		</weaponTags>
+		<initialWillRange>0~1</initialWillRange>
+		<initialResistanceRange>10~17</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>6~9</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<!-- ========================= TIER 2 ================================ -->
+	
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_Bowman</defName>
+		<label>bowman</label>
+		<combatPower>70</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>700~1000</apparelMoney>
+		<apparelRequired>
+			<li>LOTR_Gondor_FootmanChainmail</li>
+			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelRequired>
+		<weaponMoney>200~400</weaponMoney>
+		<weaponTags>
+			<li>LOTR_Gondor_Warbow</li>
+		</weaponTags>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>14~22</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>4~12</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_Swordsman</defName>
+		<label>swordsman</label>
+		<combatPower>70</combatPower>
+		<isFighter>true</isFighter>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>700~1000</apparelMoney>
+		<apparelRequired>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Shield_GondorC</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelRequired>
+		<weaponMoney>200~400</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_SwordFootman</li>
+			<li>LOTR_MeleeWeapon_Gondor_SwordCaptain</li>
+			<li>LOTR_MeleeWeapon_Gondor_SwordWarden</li>
+		</weaponTags>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>14~22</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>4~12</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_Spearman</defName>
+		<label>spearman</label>
+		<combatPower>70</combatPower>
+		<isFighter>true</isFighter>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>700~1000</apparelMoney>
+		<apparelRequired>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Shield_GondorC</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelRequired>
+		<weaponMoney>200~400</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_Spear</li>
+		</weaponTags>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>14~22</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>4~12</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<!-- ========================= TIER 3 ================================ -->
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_Archer</defName>
+		<label>archer</label>
+		<combatPower>85</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>900~1200</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_FootmanCaptainHelm</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Handwear_GondorBracersSplinted</li>
+			<li>LOTR_Footwear_BootsSplinted</li>
+		</apparelRequired>
+		<weaponMoney>260~450</weaponMoney>
+		<weaponTags>
+			<li>LOTR_Gondor_Warbow</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>19~25</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>8~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_VeteranSwordsman</defName>
+		<label>veteran swordsman</label>
+		<combatPower>85</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>900~1200</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_FootmanCaptainOfficerHelm</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Handwear_GondorBracersSplinted</li>
+			<li>LOTR_Footwear_BootsSplinted</li>
+			<li>LOTR_Shield_GondorA</li>
+		</apparelRequired>
+		<weaponMoney>260~450</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_SwordFootman</li>
+			<li>LOTR_MeleeWeapon_Gondor_SwordCaptain</li>
+			<li>LOTR_MeleeWeapon_Gondor_SwordOfficer</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>19~25</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>8~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_VeteranSwordsman2H</defName>
+		<label>veteran swordsman 2H</label>
+		<combatPower>85</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>900~1200</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_FootmanCaptainOfficerHelm</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Handwear_GondorBracersSplinted</li>
+			<li>LOTR_Footwear_BootsSplinted</li>
+		</apparelRequired>
+		<weaponMoney>260~450</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_Greatsword</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>19~25</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>8~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_VeteranSpearman</defName>
+		<label>veteran spearman</label>
+		<combatPower>85</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>900~1200</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_FootmanCaptainOfficerHelm</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Handwear_GondorBracersSplinted</li>
+			<li>LOTR_Footwear_BootsSplinted</li>
+			<li>LOTR_Shield_GondorA</li>
+		</apparelRequired>
+		<weaponMoney>260~450</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_Spear</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>19~25</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>8~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_Standard</defName>
+		<label>standard bearer</label>
+		<combatPower>85</combatPower>
+		<canBeSapper>false</canBeSapper>
+		<isFighter>true</isFighter>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>900~1200</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_Standard</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Gondor_CaptainHelm</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Handwear_GondorBracersSplinted</li>
+			<li>LOTR_Footwear_BootsSplinted</li>
+		</apparelRequired>
+		<weaponMoney>260~450</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_Standard</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>19~25</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>8~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+
+	<!-- ========================= TIER 4 ================================ -->
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_CitadelGuard</defName>
+		<label>citadel guard</label>
+		<combatPower>100</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<apparelMoney>1000~1800</apparelMoney>
+		<apparelRequired>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Gondor_CitadelGuardHelm</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Handwear_GondorBracersPlate</li>
+			<li>LOTR_Footwear_BootsPlate</li>
+			<li>LOTR_Shield_GondorA</li>
+		</apparelRequired>
+		<weaponMoney>400~700</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_SwordCitadelGuard</li>
+			<li>LOTR_MeleeWeapon_Gondor_SwordGeneral</li>
+		</weaponTags>
+		<initialWillRange>4~6</initialWillRange>
+		<initialResistanceRange>22~27</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>12~18</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_FountainGuard</defName>
+		<label>fountain guard</label>
+		<combatPower>100</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<apparelMoney>1000~1800</apparelMoney>
+		<apparelRequired>
+			<li>LOTR_Gondor_FountainGuardArmor</li>
+			<li>LOTR_Gondor_FountainGuardHelm</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Handwear_GondorBracersPlate</li>
+			<li>LOTR_Footwear_BootsPlate</li>
+			<li>LOTR_Shield_GondorA</li>
+		</apparelRequired>
+		<weaponMoney>400~700</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_Spear</li>
+		</weaponTags>
+		<initialWillRange>4~6</initialWillRange>
+		<initialResistanceRange>22~27</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>12~18</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_FountainGuard2H</defName>
+		<label>fountain guard 2H</label>
+		<combatPower>100</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<apparelMoney>1000~1800</apparelMoney>
+		<apparelRequired>
+			<li>LOTR_Gondor_FountainGuardArmor</li>
+			<li>LOTR_Gondor_FountainGuardHelm</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Handwear_GondorBracersPlate</li>
+			<li>LOTR_Footwear_BootsPlate</li>
+		</apparelRequired>
+		<weaponMoney>400~700</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_Greatsword</li>
+			<li>LOTR_MeleeWeapon_Gondor_GreatswordSteward</li>
+		</weaponTags>
+		<initialWillRange>4~6</initialWillRange>
+		<initialResistanceRange>22~27</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>12~18</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+
+	<!-- ========================= TIER 5 ================================ -->
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_General</defName>
+		<label>general</label>
+		<combatPower>110</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<apparelMoney>1200~2000</apparelMoney>
+		<apparelRequired>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Gondor_GeneralHelm</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Handwear_GondorBracersPlate</li>
+			<li>LOTR_Footwear_BootsPlate</li>
+			<li>LOTR_Shield_GondorA</li>
+		</apparelRequired>
+		<weaponMoney>400~700</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_SwordGeneral</li>
+		</weaponTags>
+		<initialWillRange>4~6</initialWillRange>
+		<initialResistanceRange>20~30</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>12~18</range>
+			</li>
+			<li>
+				<skill>Social</skill>
+				<range>7~14</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_GondorPawnKindBase">
+		<defName>LOTR_Gondor_Steward</defName>
+		<label>steward</label>
+		<combatPower>120</combatPower>
+		<minGenerationAge>30</minGenerationAge>
+		<maxGenerationAge>70</maxGenerationAge>
+		<itemQuality>Good</itemQuality>
+		<factionLeader>true</factionLeader>
+		<apparelMoney>1600~2400</apparelMoney>
+
+		<apparelTags>
+			<li>LOTR_Gondor_Steward</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Gondor_RoyalPlate</li>
+			<li>LOTR_Gondor_RoyalLeaderHelm</li>
+			<li>LOTR_Handwear_GondorBracersPlate</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Footwear_BootsPlate</li>
+		</apparelRequired>
+		<weaponMoney>500~900</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_GreatswordSteward</li>
+		</weaponTags>
+		<initialWillRange>4~6</initialWillRange>
+		<initialResistanceRange>20~30</initialResistanceRange>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>16~19</range>
+			</li>
+			<li>
+				<skill>Social</skill>
+				<range>10~15</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+</Defs>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<DesignatorDropdownGroupDef>
+		<defName>LOTR_Floor_GondorPattern</defName>
+		<label>gondor pattern tiles</label>
+	</DesignatorDropdownGroupDef>
+
+	<DesignatorDropdownGroupDef>
+		<defName>LOTR_Floor_GondorSingleTile</defName>
+		<label>gondor single tiles</label>
+	</DesignatorDropdownGroupDef>
+
+	<DesignatorDropdownGroupDef>
+		<defName>LOTR_Floor_GondorHorizontal</defName>
+		<label>gondor horizontal tiles</label>
+	</DesignatorDropdownGroupDef>
+
+	<DesignatorDropdownGroupDef>
+		<defName>LOTR_Floor_GondorVertical</defName>
+		<label>gondor vertical tiles</label>
+	</DesignatorDropdownGroupDef>
+
+	<DesignatorDropdownGroupDef>
+		<defName>LOTR_Floor_GondorStonePavement</defName>
+		<label>gondor stone pavement</label>
+	</DesignatorDropdownGroupDef>
+	
+	<DesignatorDropdownGroupDef>
+		<defName>LOTR_Floor_WoodFloor</defName>
+		<label>wood floor</label>
+	</DesignatorDropdownGroupDef>
+	
+</Defs>

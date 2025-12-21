@@ -1,0 +1,498 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Defs>
+  <BackstoryDef>
+    <defName>LOTR_Gondor_PageOfMinasTirith</defName>
+    <title>page of Minas Tirith</title>
+    <titleShort>page</titleShort>
+    <description>[PAWN_nameDef] served nobles in the halls of the White City, learning courtesy and discipline through quiet observation.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_SquireOfGondor</defName>
+    <title>squire of Gondor</title>
+    <titleShort>squire</titleShort>
+    <description>[PAWN_nameDef] trained alongside knights, learning swordplay and care of arms in preparation for knighthood.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Melee>4</Melee>
+      <Shooting>1</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_LibraryAcolyte</defName>
+    <title>library acolyte</title>
+    <titleShort>acolyte</titleShort>
+    <description>[PAWN_nameDef] grew up among the scrolls and tomes of Minas Tirith’s archives, developing a love of learning.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Intellectual>4</Intellectual>
+      <Crafting>1</Crafting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_WallRunner</defName>
+    <title>wall runner</title>
+    <titleShort>runner</titleShort>
+    <description>[PAWN_nameDef] delivered messages for the city guard, dashing along the ramparts and through winding alleys.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Shooting>2</Shooting>
+      <Social>2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_ArchivistAssistant</defName>
+    <title>archivist's assistant</title>
+    <titleShort>scribe</titleShort>
+    <description>[PAWN_nameDef] copied scrolls and sorted parchments for the stewards' scribes.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Intellectual>3</Intellectual>
+      <Artistic>2</Artistic>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_HallAttendant</defName>
+    <title>hall attendant</title>
+    <titleShort>attendant</titleShort>
+    <description>[PAWN_nameDef] spent childhood fetching wine and food in noble halls, learning how to speak politely and serve discreetly.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Cooking>2</Cooking>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_YardBoy</defName>
+    <title>training yard boy</title>
+    <titleShort>trainee</titleShort>
+    <description>[PAWN_nameDef] spent hours watching and mimicking the guards training in the yard.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Melee>3</Melee>
+      <Social>1</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_HealersApprentice</defName>
+    <title>healer's apprentice</title>
+    <titleShort>apprentice</titleShort>
+    <description>[PAWN_nameDef] helped gather herbs and tend wounds under a healer in Minas Tirith.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Medicine>3</Medicine>
+      <Plants>2</Plants>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_SongStudent</defName>
+    <title>student of song</title>
+    <titleShort>singer</titleShort>
+    <description>[PAWN_nameDef] trained in music and tales, performing before guests in the court.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Artistic>3</Artistic>
+      <Social>2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_StreetScout</defName>
+    <title>street scout</title>
+    <titleShort>scout</titleShort>
+    <description>[PAWN_nameDef] wandered the streets of the White City, learning to navigate crowds and overhear secrets.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>2</Social>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_BirdTamer</defName>
+    <title>bird tamer</title>
+    <titleShort>tamer</titleShort>
+    <description>[PAWN_nameDef] raised pigeons and hawks for the nobles, learning how to handle animals.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Animals>4</Animals>
+      <Shooting>1</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_GatekeeperChild</defName>
+    <title>gatekeeper's child</title>
+    <titleShort>gatechild</titleShort>
+    <description>[PAWN_nameDef] helped inspect incoming goods and watch the city gates.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Shooting>2</Shooting>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_YoungFalconer</defName>
+    <title>young falconer</title>
+    <titleShort>falconer</titleShort>
+    <description>[PAWN_nameDef] trained alongside elders in handling falcons for hunting.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Animals>3</Animals>
+      <Shooting>2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_HouseholdWard</defName>
+    <title>household ward</title>
+    <titleShort>ward</titleShort>
+    <description>[PAWN_nameDef] was fostered by a noble family, expected to learn etiquette and politics.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_StableHand</defName>
+    <title>stable hand</title>
+    <titleShort>hand</titleShort>
+    <description>[PAWN_nameDef] cared for the horses of Gondor's knights, cleaning stables and learning to ride.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Animals>3</Animals>
+      <Plants>1</Plants>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_Bellringer</defName>
+    <title>bell ringer</title>
+    <titleShort>bellboy</titleShort>
+    <description>[PAWN_nameDef] rang signals in the towers during drills and alerts.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>2</Social>
+      <Shooting>2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_YoungMessenger</defName>
+    <title>young messenger</title>
+    <titleShort>messenger</titleShort>
+    <description>[PAWN_nameDef] delivered letters through the levels of Minas Tirith.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>2</Social>
+      <Plants>2</Plants>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_ArtisanApprentice</defName>
+    <title>artisan's apprentice</title>
+    <titleShort>artisan</titleShort>
+    <description>[PAWN_nameDef] grew up in a smithy, learning the basics of tools and metal.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Crafting>4</Crafting>
+      <Construction>1</Construction>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_ChoirSinger</defName>
+    <title>choir singer</title>
+    <titleShort>singer</titleShort>
+    <description>[PAWN_nameDef] sang in the city’s choirs, practicing harmony and memory.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Artistic>3</Artistic>
+      <Social>2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_YoungScribe</defName>
+    <title>young scribe</title>
+    <titleShort>scribe</titleShort>
+    <description>[PAWN_nameDef] learned to read and write under the city’s scribes.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Intellectual>3</Intellectual>
+      <Social>2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_YoungGuard</defName>
+    <title>young guard</title>
+    <titleShort>guard</titleShort>
+    <description>[PAWN_nameDef] trained with the city guard, learning discipline and basic combat.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Melee>3</Melee>
+      <Shooting>2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+    
+  <BackstoryDef>
+    <defName>LOTR_Gondor_ChildOfTheCity</defName>
+    <title>child of the city</title>
+    <titleShort>city child</titleShort>
+    <description>[PAWN_nameDef] grew up in the bustling streets of Minas Tirith, learning to navigate its alleys and markets.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_FieldWatcher</defName>
+    <title>field watcher</title>
+    <titleShort>watcher</titleShort>
+    <description>[PAWN_nameDef] kept an eye on crops and helped keep birds away near the Pelennor fields.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Plants>3</Plants>
+      <Animals>2</Animals>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_TowerLampLighter</defName>
+    <title>tower lamp-lighter</title>
+    <titleShort>lamp-lighter</titleShort>
+    <description>[PAWN_nameDef] spent many evenings climbing the winding stairs of Minas Tirith’s towers, lighting lanterns that guided travelers and watchmen through the night. The flicker of flame and the hush of the city at dusk became a familiar comfort, and [PAWN_pronoun] learned patience and care in every step.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Construction>2</Construction>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_MarketRunner</defName>
+    <title>market runner</title>
+    <titleShort>runner</titleShort>
+    <description>[PAWN_nameDef] darted between the bustling stalls of the city’s great market, carrying messages and goods for merchants and townsfolk alike. Amidst the cries of vendors and the clang of coins, [PAWN_pronoun] learned the art of swift negotiation and the value of a keen eye.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>2</Social>
+      <Crafting>2</Crafting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_StoneCarverApprentice</defName>
+    <title>stonecarver's apprentice</title>
+    <titleShort>carver</titleShort>
+    <description>[PAWN_nameDef] learned the ancient craft of shaping white stone, helping to repair the walls and statues of the White City. Under the watchful gaze of master masons, [PAWN_pronoun] gained a steady hand and a deep respect for Gondor’s enduring legacy.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Construction>3</Construction>
+      <Artistic>2</Artistic>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_FountainSquarePerformer</defName>
+    <title>fountain square performer</title>
+    <titleShort>performer</titleShort>
+    <description>[PAWN_nameDef] grew up entertaining crowds in the echoing squares of Minas Tirith, singing songs and telling tales beneath the spray of ancient fountains. The applause of strangers and the stories of old became [PAWN_possessive] greatest teachers.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Artistic>3</Artistic>
+      <Social>2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_HerbalistChild</defName>
+    <title>herbalist's child</title>
+    <titleShort>herbalist</titleShort>
+    <description>[PAWN_nameDef] wandered the gardens and wild slopes outside the city, gathering rare herbs for healers and apothecaries. The scents of earth and leaf, and the wisdom of old remedies, became part of [PAWN_possessive] childhood lore.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Plants>3</Plants>
+      <Medicine>2</Medicine>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_SentinelTrainee</defName>
+    <title>sentinel trainee</title>
+    <titleShort>sentinel</titleShort>
+    <description>[PAWN_nameDef] stood watch atop the city’s walls, learning to spot distant fires and the movement of shadows beyond the Pelennor. The discipline of vigilance and the thrill of anticipation shaped [PAWN_possessive] early years.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Shooting>2</Shooting>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_BakerApprentice</defName>
+    <title>baker's apprentice</title>
+    <titleShort>baker</titleShort>
+    <description>[PAWN_nameDef] rose before dawn to knead dough and tend ovens, filling the city’s streets with the scent of fresh bread. The warmth of the hearth and the rhythm of daily labor taught [PAWN_objective] the value of diligence and generosity.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Cooking>3</Cooking>
+      <Social>1</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_ArchivistChild</defName>
+    <title>archivist's child</title>
+    <titleShort>archivist</titleShort>
+    <description>[PAWN_nameDef] spent countless hours in the shadowed halls of the city’s archives, learning to decipher faded scripts and preserve the wisdom of ages past. The silence of parchment and the weight of history became [PAWN_possessive] companions.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Intellectual>4</Intellectual>
+      <Crafting>1</Crafting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_FalconersWard</defName>
+    <title>falconer's ward</title>
+    <titleShort>ward</titleShort>
+    <description>[PAWN_nameDef] was entrusted to the care of the city’s falconers, learning to train and fly birds of prey above the towers. The bond between handler and hawk, and the freedom of the open sky, left a lasting mark on [PAWN_objective].</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Animals>3</Animals>
+      <Shooting>2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Gondor_WhiteTreeCaretaker</defName>
+    <title>White Tree caretaker</title>
+    <titleShort>caretaker</titleShort>
+    <description>[PAWN_nameDef] was chosen to help tend the gardens surrounding the White Tree, learning reverence for Gondor’s most sacred symbol. The hush of ancient roots and the hope of renewal became central to [PAWN_possessive] childhood dreams.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Plants>3</Plants>
+      <Artistic>2</Artistic>
+    </skillGains>
+    <spawnCategories>
+      <li>GondorHigh</li>
+    </spawnCategories>
+  </BackstoryDef>
+  
+</Defs>

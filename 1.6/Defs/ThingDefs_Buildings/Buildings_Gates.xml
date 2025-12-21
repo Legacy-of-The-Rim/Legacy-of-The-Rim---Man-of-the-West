@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="DoorBase">
+		<defName>LOTR_GondorDoor</defName>
+		<label>gondor door</label>
+		<description>A solid wooden door reinforced with metal framing, fitted with a handle and a sturdy lock. Built to guard the halls of stone with strength and quiet dignity.</description>
+		<statBases>
+			<WorkToBuild>1000</WorkToBuild>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Gate/Door/LOTR_GondorDoor_Mover</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<damageData>
+				<enabled>false</enabled>
+			</damageData>
+		</graphicData>
+		<stuffCategories Inherit="False">
+			<li>Woody</li>
+		</stuffCategories>
+		<uiIconPath>Things/Building/Furniture/Gate/Door/LOTR_GondorDoor_MenuIcon</uiIconPath>
+		<costStuffCount>35</costStuffCount>
+		<designationHotKey>Misc1</designationHotKey>
+		<useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+		<researchPrerequisites>
+			<li>LOTR_SimpleFurniture</li>
+		</researchPrerequisites>
+		<building>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Furniture/Gate/Door/LOTR_GondorDoor_MenuIcon</texPath>
+				<graphicClass>Graphic_Multi</graphicClass>
+			</blueprintGraphicData>
+		</building>
+	</ThingDef>
+
+
+	<ThingDef ParentName="DoorBase">
+		<defName>LOTR_Gondor2x1Gate</defName>
+		<label>gondor door (medium)</label>
+		<description>Tall wooden doors set in iron-bound frames, built to span wider halls and passageways. A carved stone arch crowns the doorway, lending weight and grandeur to its presence.</description>
+		<thingClass>Building_MultiTileDoor</thingClass>
+		<statBases>
+			<WorkToBuild>5500</WorkToBuild>
+			<MaxHitPoints>800</MaxHitPoints>
+			<DoorOpenSpeed>0.8</DoorOpenSpeed>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Furniture/Gate/GondorGate2x1_Mover</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<damageData>
+				<enabled>false</enabled>
+			</damageData>
+		</graphicData>
+		<uiIconPath>Things/Building/Furniture/Gate/GondorGate2x1_MenuIcon_south</uiIconPath>
+		<useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+		<size>(2, 1)</size>
+		<rotatable>true</rotatable>
+		<costStuffCount>130</costStuffCount>
+		<stuffCategories Inherit="False">
+			<li>Stony</li>
+		</stuffCategories>
+		<building>
+			<blueprintClass>Blueprint_Build</blueprintClass>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Furniture/Gate/GondorGate2x1_MenuIcon</texPath>
+				<graphicClass>Graphic_Multi</graphicClass>
+				<shaderType>EdgeDetect</shaderType>
+				<drawSize>(2.8, 2.8)</drawSize>
+			</blueprintGraphicData>
+			<isSupportDoor>true</isSupportDoor>
+			<doorTopGraphic>
+				<texPath>Things/Building/Furniture/Gate/GondorGate2x1_Top</texPath>
+				<graphicClass>Graphic_Multi</graphicClass>
+				<drawSize>(3, 2)</drawSize>
+			</doorTopGraphic>
+			<doorSupportGraphic>
+				<texPath>Things/Building/Furniture/Gate/GondorGate2x1_Support</texPath>
+				<graphicClass>Graphic_Multi</graphicClass>
+				<drawSize>(3, 2)</drawSize>
+			</doorSupportGraphic>
+		</building>
+		<researchPrerequisites>
+			<li>LOTR_GondorNobleArchitecture</li>
+		</researchPrerequisites>
+		<placeWorkers>
+			<li>PlaceWorker_MultiCellDoor</li>
+		</placeWorkers>
+	</ThingDef>
+
+
+
+</Defs>

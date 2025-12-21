@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<GeneDef ParentName="GeneSkinColorOverride">
+		<defName>LOTR_WhiteSkin</defName>
+		<label>white skin</label>
+		<labelShortAdj>white</labelShortAdj>
+		<description>Carriers of this gene have white, natural skin tone</description>
+		<iconPath>UI/GeneIcons/Gene_WhiteSkin</iconPath>
+		<skinColorOverride>(238, 203, 171)</skinColorOverride>
+		<randomBrightnessFactor>0</randomBrightnessFactor>
+		<displayCategory>Cosmetic_Skin</displayCategory>
+		<displayOrderInCategory>93</displayOrderInCategory>
+		<symbolPack>
+			<prefixSymbols>
+				<li><symbol>alabaster</symbol></li>
+				<li><symbol>ivory</symbol></li>
+				<li><symbol>moon</symbol></li>
+				<li><symbol>pure</symbol></li>
+				<li><symbol>gleam</symbol></li>
+				<li><symbol>opal</symbol></li>
+				<li><symbol>bright</symbol></li>
+				<li><symbol>snowy</symbol></li>
+				<li><symbol>cloud</symbol></li>
+				<li><symbol>light</symbol></li>
+				<li><symbol>marble</symbol></li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li><symbol>dawn</symbol></li>
+				<li><symbol>shine</symbol></li>
+				<li><symbol>hue</symbol></li>
+				<li><symbol>luster</symbol></li>
+				<li><symbol>grace</symbol></li>
+				<li><symbol>silk</symbol></li>
+				<li><symbol>glimmer</symbol></li>
+			</suffixSymbols>
+		</symbolPack>
+	</GeneDef>
+</Defs>

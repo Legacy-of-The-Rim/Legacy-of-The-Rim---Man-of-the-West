@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>LOTR_GondorBastionStart</defName>
+		<label>The Last Bastion of Gondor</label>
+		<description>The White Tree has withered, and the great towers of Minas Tirith no longer cast their full shadow over the realm. You are the last scions of Gondor’s once-mighty line — warriors, scholars and craftsmen sworn to restore the flame of the West. Far from the city’s ruins, in a hidden valley or fortified outpost, you begin again. With little more than pride and steel, you must reclaim the dignity and strength of your fathers.</description>
+      
+		<scenario>
+			<summary>Four Gondorians, scattered, must restore the White City’s legacy — or perish in shadow.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>LOTR_PlayerGondorFaction</factionDef>
+			</playerFaction>
+			<parts>
+
+				<!-- Config pages -->
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
+					<def>ConfigPage_ConfigureStartingPawns</def>
+					<pawnCount>4</pawnCount>
+					<pawnChoiceCount>6</pawnChoiceCount>
+				</li>
+
+				<!-- Player starting stuff spawn method-->
+				<li Class="VEF.Planet.ScenPart_ArriveAtEdge">
+					<def>VFEC_PlayerPawnsArriveMethodEdge</def>
+					<location>(48, 0, 0)</location>
+				</li>
+        
+        
+				<!-- Player starting things -->
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Pemmican</thingDef>
+					<count>200</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineHerbal</thingDef>
+					<count>20</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>LOTR_MeleeWeapon_Gondor_SwordFootman</thingDef>
+					<stuff>Steel</stuff>
+					<count>2</count>
+				</li>
+				<li Class="ScenPart_StartingAnimal">
+					<def>StartingAnimal</def>
+					<count>1</count>
+					<bondToRandomPlayerPawnChance>1.0</bondToRandomPlayerPawnChance>
+				</li>
+
+				<!-- Scatter some things near player start -->
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>Steel</thingDef>
+					<count>200</count>
+				</li>
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>WoodLog</thingDef>
+					<count>200</count>
+				</li>
+
+				<!-- Scatter some things anywhere -->
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>WoodLog</thingDef>
+					<count>300</count>
+				</li>
+        
+			</parts>
+		</scenario>
+	</ScenarioDef>
+
+</Defs>

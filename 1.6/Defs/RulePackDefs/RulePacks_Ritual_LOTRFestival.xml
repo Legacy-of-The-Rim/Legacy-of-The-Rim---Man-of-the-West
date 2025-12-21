@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Root -->
+
+  <RulePackDef>
+    <defName>LOTR_NamerRitualFestival_Gondor</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_ritualName->[festivalName]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <!-- Re-used content -->
+
+  <RulePackDef>
+    <defName>LOTR_NamerFestivalGondor</defName>
+    <rulePack>
+      <rulesStrings>
+
+        <li>festivalName->[festival] of the West</li>
+        <li>festivalName->[festival] of the White City</li>
+        <li>festivalName->[festival] of Duty</li>
+        <li>festivalName->[festival] of the Steward</li>
+        <li>festivalName->[festival] of the Numenor</li>
+
+        <li>festival->vigil</li>
+        <li>festival->remembrance</li>
+        <li>festival->watch</li>
+        <li>festival->commemoration</li>
+        <li>festival->oath-gathering</li>
+        <li>festival->solemn assembly</li>
+
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <!-- Culture-specific -->
+
+  <RulePackDef>
+    <defName>LOTR_NamerFestivalGondorian</defName>
+    <include>
+      <li>LOTR_NamerFestivalGondor</li>
+    </include>
+  </RulePackDef>
+
+</Defs>
