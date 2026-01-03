@@ -10,7 +10,7 @@
 		<ideoNameMaker MayRequire="Ludeon.RimWorld.Ideology">LOTR_NamerIdeo_Gondor</ideoNameMaker>
 		<deityNameMaker MayRequire="Ludeon.RimWorld.Ideology">LOTR_NamerDeity_Gondor</deityNameMaker>
 		<deityTypeMaker MayRequire="Ludeon.RimWorld.Ideology">DeityTypeMakerRustican</deityTypeMaker>
-		<festivalNameMaker MayRequire="Ludeon.RimWorld.Ideology">LOTR_NamerRitualFestival_Gondor</festivalNameMaker>
+		<festivalNameMaker MayRequire="Ludeon.RimWorld.Ideology">LOTR_NamerFestivalGondorian</festivalNameMaker>
 		<leaderTitleMaker MayRequire="Ludeon.RimWorld.Ideology">LOTR_LeaderTitleMaker_Gondor</leaderTitleMaker>
 		<allowedPlaceTags>
 			<li>OriginTribal</li>

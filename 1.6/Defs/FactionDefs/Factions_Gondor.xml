@@ -46,26 +46,23 @@
 		<!--              FIXED IDEOLOGY                 -->
 		<fixedIdeo>true</fixedIdeo>
 		<ideoName>Gondorian ideology</ideoName>
-		<ideoDescription>tbd</ideoDescription>
+		<ideoDescription>But Ilúvatar knew that Men, being set amid the turmoils of the powers of the world, would stray often, and would not use their gifts in harmony; and he said: 'These too in their time shall find that all that they do redounds at the end only to the glory of my work.</ideoDescription>
 		<deityPresets>
 			<li>
 				<nameType>
-					<name>Eru Iluvataar</name>
-					<type>God of All</type>
+					<name>Eru Iluvatar</name>
+					<type>The One</type>
 				</nameType>
 				<gender>Male</gender>
 				<iconPath>MapIcons/GondorCastle</iconPath>
 			</li>
 		</deityPresets>
-		<styles>
-			<li>Gondorian</li>
-		</styles>
 		<forcedMemes>
 			<li MayRequire="VanillaExpanded.VMemesE">VME_Healthcare</li>
 			<li MayRequire="VanillaExpanded.VMemesE">VME_CityBuilders</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">LOTR_ShieldOfTheWest</li>
 		</forcedMemes>
-		<requiredPreceptsOnly>true</requiredPreceptsOnly>
+		<!--requiredPreceptsOnly>true</requiredPreceptsOnly-->
 		<disallowedPrecepts>
 			<li MayRequire="Ludeon.RimWorld.Ideology">Lovin_FreeApproved</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDiversity_Exalted</li>
@@ -76,9 +73,6 @@
 			<li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator_Preferred</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">NeuralSupercharge_Preferred</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">AgeReversal_Demanded</li>
-			<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Abhorrent</li>
-			<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Horrible</li>
-			<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Disapproved</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">Execution_Abhorrent</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">Execution_Horrible</li>
 			<!-- Apparel -->
@@ -99,9 +93,9 @@
 			<li MayRequire="Ludeon.RimWorld.Ideology">Nudity_Female_UncoveredGroinChestHairOrFaceDisapproved</li>
 		</disallowedPrecepts>
 		<structureMemeWeights>
-			<Structure_TheistEmbodied MayRequire="Ludeon.RimWorld.Ideology">0</Structure_TheistEmbodied>
-			<Structure_TheistAbstract MayRequire="Ludeon.RimWorld.Ideology">0</Structure_TheistAbstract>
-			<Structure_Ideological MayRequire="Ludeon.RimWorld.Ideology">1</Structure_Ideological>
+			<Structure_TheistEmbodied MayRequire="Ludeon.RimWorld.Ideology">0.5</Structure_TheistEmbodied>
+			<Structure_TheistAbstract MayRequire="Ludeon.RimWorld.Ideology">0.5</Structure_TheistAbstract>
+			<Structure_Ideological MayRequire="Ludeon.RimWorld.Ideology">0</Structure_Ideological>
 			<Structure_Archist MayRequire="Ludeon.RimWorld.Ideology">0</Structure_Archist>
 			<Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">0</Structure_OriginChristian>
 			<Structure_OriginIslamic MayRequire="Ludeon.RimWorld.Ideology">0</Structure_OriginIslamic>

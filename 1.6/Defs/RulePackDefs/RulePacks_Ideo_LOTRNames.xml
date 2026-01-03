@@ -6,14 +6,20 @@
     <rulePack>
       <rulesStrings>
 
+        <!-- From key deity -->
         <li>r_ideoName->Memory of The Valar</li>
         <li>r_ideoName->Bulwark of The West</li>
         <li>r_ideoName->Oath of The West</li>
 
+
         <li>r_ideoAdjective->[keyDeity]ic</li>
+
+         <!-- From symbol pack -->
+        <li>r_ideoAdjective(priority=1)->[packAdjective]</li>
 
         <li>r_memberName->[keyDeity]ist</li>
         <li>r_memberName->[keyDeity]ite</li>
+        <li>r_memberName->[packMember]</li>
 
       </rulesStrings>
     </rulePack>

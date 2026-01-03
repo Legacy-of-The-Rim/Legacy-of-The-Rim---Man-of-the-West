@@ -19,11 +19,18 @@
     <rulePack>
       <rulesStrings>
 
-        <li>festivalName->[festival] of the West</li>
-        <li>festivalName->[festival] of the White City</li>
-        <li>festivalName->[festival] of Duty</li>
-        <li>festivalName->[festival] of the Steward</li>
-        <li>festivalName->[festival] of the Numenor</li>
+        <li>festivalName(p=4)->[festival] of the West</li>
+        <li>festivalName(p=4)->[festival] of the White City</li>
+        <li>festivalName(p=4)->[festival] of Duty</li>
+        <li>festivalName(p=4)->[festival] of the Steward</li>
+        <li>festivalName(p=4)->[festival] of the Numenor</li>
+        <li>festivalName->[memeAdjective] [festival]</li>
+        <li>festivalName->[festival] of [chosenTheme]</li>
+        <li>festivalName->[chosenAdjective] [festival]</li>
+        <li>festivalName(p=4)->[keyDeity]'s [festival]</li>
+        <li>festivalName->[festival] of [keyDeity]</li>
+        <li>festivalName->[festival] of [memeConcept]</li>
+        <li>festivalName->[festival] of [chosenIdeoName]</li>
 
         <li>festival->vigil</li>
         <li>festival->remembrance</li>
