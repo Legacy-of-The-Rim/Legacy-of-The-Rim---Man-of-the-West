@@ -13,6 +13,16 @@
 		<configurationListOrderPriority>50</configurationListOrderPriority>
 		<displayInFactionSelection>true</displayInFactionSelection>
 		<factionNameMaker>NamerFactionTribal</factionNameMaker>
+		<apparelStuffFilter>
+			<thingDefs>
+				<li MayRequire="DankPyon.Medieval.Overhaul">DankPyon_IronIngot</li>
+				<li>Steel</li>
+				<li MayRequire="DankPyon.Medieval.Overhaul">DankPyon_Linen</li>
+				<li>Leather_Plain</li>
+				<li>WoodLog</li>
+			</thingDefs>
+		</apparelStuffFilter>
+
 
 		<fixedName>Gondor</fixedName>
 		<settlementNameMaker>LOTR_Namer_GondorSettlements</settlementNameMaker>

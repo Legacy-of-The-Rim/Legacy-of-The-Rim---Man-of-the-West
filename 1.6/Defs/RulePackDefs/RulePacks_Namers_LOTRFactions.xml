@@ -49,10 +49,11 @@
 		<defName>LOTR_NamerPersonHuman</defName>
 		<include>
 		  <li>LOTR_NamerPersonLOTRUtility</li>
+		  <li>EmpireNameUtility</li>
 		</include>
 		<rulePack>
 		  <rulesStrings>
-			<li>r_name(p=2)->[LOTR_HumanFirst_Male] [LOTR_HumanLast]</li>
+			<li>r_name(p=30)->[LOTR_HumanFirst_Male] [LOTR_HumanLast]</li>
 		  </rulesStrings>
 		</rulePack>
 	</RulePackDef>
@@ -61,10 +62,11 @@
 		<defName>LOTR_NamerPersonHumanFemale</defName>
 		<include>
 		  <li>LOTR_NamerPersonLOTRUtility</li>
+		  <li>EmpireNameUtility</li>
 		</include>
 		<rulePack>
 		  <rulesStrings>
-			<li>r_name(p=2)->[LOTR_HumanFirst_Female] [LOTR_HumanLast]</li>
+			<li>r_name(p=30)->[LOTR_HumanFirst_Female] [LOTR_HumanLast]</li>
 		  </rulesStrings>
 		</rulePack>
 	</RulePackDef>

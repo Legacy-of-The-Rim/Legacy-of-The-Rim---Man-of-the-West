@@ -16,7 +16,11 @@
 		<disallowedTraits>
 			<li>Wimp</li>
 			<li>Nudist</li>
+			<li>Cannibal</li>
 		</disallowedTraits>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
 	</PawnKindDef>
 
 
@@ -32,9 +36,18 @@
 			<max>1</max>
 		</gearHealthRange>
 		<apparelMoney>400~700</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_FootmanChainmail</li>
+			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_FootmanChainmail</li>
 			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesPadded</li>
 			<li>LOTR_Handwear_GondorBracersLeather</li>
 			<li>LOTR_Footwear_BootsLeather</li>
@@ -62,6 +75,11 @@
 		<isFighter>true</isFighter>
 		<gearHealthRange>0.6~2</gearHealthRange>
 		<apparelMoney>300~500</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_WatchmanMail</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_WatchmanMail</li>
 			<li>LOTR_Apparel_Underpants</li>
@@ -73,9 +91,6 @@
 		</weaponTags>
 		<initialWillRange>2~4</initialWillRange>
 		<initialResistanceRange>10~182</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -92,10 +107,20 @@
 		<isFighter>true</isFighter>
 		<gearHealthRange>0.6~2</gearHealthRange>
 		<apparelMoney>600~800</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_FootmanChainmail</li>
+			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Shield_GondorB</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_FootmanChainmail</li>
 			<li>LOTR_Gondor_FootmanHelm</li>
 			<li>LOTR_Shield_GondorB</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesPadded</li>
 			<li>LOTR_Handwear_GondorBracersLeather</li>
 			<li>LOTR_Footwear_BootsLeather</li>
@@ -106,9 +131,6 @@
 		</weaponTags>
 		<initialWillRange>2~4</initialWillRange>
 		<initialResistanceRange>14~22</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -126,9 +148,18 @@
 		<!--isFighter>true</isFighter-->
 		<gearHealthRange>0.6~2</gearHealthRange>
 		<apparelMoney>600~800</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_WatchmanMail</li>
+			<li>LOTR_Gondor_WatchmanHood</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_WatchmanMail</li>
 			<li>LOTR_Gondor_WatchmanHood</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesPadded</li>
 			<li>LOTR_Handwear_GondorBracersLeather</li>
 			<li>LOTR_Footwear_BootsLeather</li>
@@ -140,9 +171,9 @@
 		</weaponTags>
 		<initialWillRange>0~1</initialWillRange>
 		<initialResistanceRange>10~17</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
 		<skills>
 			<li>
 				<skill>Shooting</skill>
@@ -160,12 +191,22 @@
 		<canBeSapper>true</canBeSapper>
 		<gearHealthRange>0.8~1.8</gearHealthRange>
 		<apparelMoney>700~1000</apparelMoney>
-		<apparelRequired>
+		<apparelTags>
 			<li>LOTR_Gondor_FootmanChainmail</li>
 			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesPadded</li>
 			<li>LOTR_Handwear_GondorBracersLeather</li>
 			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Gondor_FootmanChainmail</li>
+			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>200~400</weaponMoney>
 		<weaponTags>
@@ -173,9 +214,6 @@
 		</weaponTags>
 		<initialWillRange>2~4</initialWillRange>
 		<initialResistanceRange>14~22</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<disallowedTraits>
 			<li>Brawler</li>
 		</disallowedTraits>
@@ -195,13 +233,24 @@
 		<canBeSapper>true</canBeSapper>
 		<gearHealthRange>0.8~1.8</gearHealthRange>
 		<apparelMoney>700~1000</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Shield_GondorC</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_PlateArmor</li>
 			<li>LOTR_Gondor_FootmanHelm</li>
 			<li>LOTR_Shield_GondorC</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesPadded</li>
 			<li>LOTR_Handwear_GondorBracersLeather</li>
 			<li>LOTR_Footwear_BootsLeather</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>200~400</weaponMoney>
 		<weaponTags>
@@ -211,9 +260,6 @@
 		</weaponTags>
 		<initialWillRange>2~4</initialWillRange>
 		<initialResistanceRange>14~22</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -230,13 +276,24 @@
 		<canBeSapper>true</canBeSapper>
 		<gearHealthRange>0.8~1.8</gearHealthRange>
 		<apparelMoney>700~1000</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Shield_GondorC</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_PlateArmor</li>
 			<li>LOTR_Gondor_FootmanHelm</li>
 			<li>LOTR_Shield_GondorC</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesPadded</li>
 			<li>LOTR_Handwear_GondorBracersLeather</li>
 			<li>LOTR_Footwear_BootsLeather</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>200~400</weaponMoney>
 		<weaponTags>
@@ -244,9 +301,6 @@
 		</weaponTags>
 		<initialWillRange>2~4</initialWillRange>
 		<initialResistanceRange>14~22</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -266,12 +320,19 @@
 		<apparelMoney>900~1200</apparelMoney>
 		<apparelTags>
 			<li>LOTR_Gondor_FootmanCaptainHelm</li>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Handwear_GondorBracersSplinted</li>
+			<li>LOTR_Footwear_BootsSplinted</li>
 		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_PlateArmor</li>
 			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Handwear_GondorBracersSplinted</li>
 			<li>LOTR_Footwear_BootsSplinted</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>260~450</weaponMoney>
 		<weaponTags>
@@ -279,9 +340,6 @@
 		</weaponTags>
 		<initialWillRange>3~5</initialWillRange>
 		<initialResistanceRange>19~25</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<disallowedTraits>
 			<li>Brawler</li>
 		</disallowedTraits>
@@ -302,13 +360,21 @@
 		<apparelMoney>900~1200</apparelMoney>
 		<apparelTags>
 			<li>LOTR_Gondor_FootmanCaptainOfficerHelm</li>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Handwear_GondorBracersSplinted</li>
+			<li>LOTR_Footwear_BootsSplinted</li>
+			<li>LOTR_Shield_GondorA</li>
 		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_PlateArmor</li>
 			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Handwear_GondorBracersSplinted</li>
 			<li>LOTR_Footwear_BootsSplinted</li>
 			<li>LOTR_Shield_GondorA</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>260~450</weaponMoney>
 		<weaponTags>
@@ -318,9 +384,6 @@
 		</weaponTags>
 		<initialWillRange>3~5</initialWillRange>
 		<initialResistanceRange>19~25</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -338,12 +401,19 @@
 		<apparelMoney>900~1200</apparelMoney>
 		<apparelTags>
 			<li>LOTR_Gondor_FootmanCaptainOfficerHelm</li>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Handwear_GondorBracersSplinted</li>
+			<li>LOTR_Footwear_BootsSplinted</li>
 		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_PlateArmor</li>
 			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Handwear_GondorBracersSplinted</li>
 			<li>LOTR_Footwear_BootsSplinted</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>260~450</weaponMoney>
 		<weaponTags>
@@ -351,9 +421,6 @@
 		</weaponTags>
 		<initialWillRange>3~5</initialWillRange>
 		<initialResistanceRange>19~25</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -371,13 +438,21 @@
 		<apparelMoney>900~1200</apparelMoney>
 		<apparelTags>
 			<li>LOTR_Gondor_FootmanCaptainOfficerHelm</li>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Handwear_GondorBracersSplinted</li>
+			<li>LOTR_Footwear_BootsSplinted</li>
+			<li>LOTR_Shield_GondorA</li>
 		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_PlateArmor</li>
 			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Handwear_GondorBracersSplinted</li>
 			<li>LOTR_Footwear_BootsSplinted</li>
 			<li>LOTR_Shield_GondorA</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>260~450</weaponMoney>
 		<weaponTags>
@@ -385,9 +460,6 @@
 		</weaponTags>
 		<initialWillRange>3~5</initialWillRange>
 		<initialResistanceRange>19~25</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -406,13 +478,21 @@
 		<apparelMoney>900~1200</apparelMoney>
 		<apparelTags>
 			<li>LOTR_Gondor_Standard</li>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Gondor_CaptainHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Handwear_GondorBracersSplinted</li>
+			<li>LOTR_Footwear_BootsSplinted</li>
 		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_PlateArmor</li>
 			<li>LOTR_Gondor_CaptainHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesChain</li>
 			<li>LOTR_Handwear_GondorBracersSplinted</li>
 			<li>LOTR_Footwear_BootsSplinted</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>260~450</weaponMoney>
 		<weaponTags>
@@ -420,9 +500,6 @@
 		</weaponTags>
 		<initialWillRange>3~5</initialWillRange>
 		<initialResistanceRange>19~25</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -440,13 +517,24 @@
 		<combatPower>100</combatPower>
 		<canBeSapper>true</canBeSapper>
 		<apparelMoney>1000~1800</apparelMoney>
-		<apparelRequired>
+		<apparelTags>
 			<li>LOTR_Gondor_PlateArmor</li>
 			<li>LOTR_Gondor_CitadelGuardHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesPlate</li>
 			<li>LOTR_Handwear_GondorBracersPlate</li>
 			<li>LOTR_Footwear_BootsPlate</li>
 			<li>LOTR_Shield_GondorA</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Gondor_CitadelGuardHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Handwear_GondorBracersPlate</li>
+			<li>LOTR_Footwear_BootsPlate</li>
+			<li>LOTR_Shield_GondorA</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>400~700</weaponMoney>
 		<weaponTags>
@@ -455,9 +543,6 @@
 		</weaponTags>
 		<initialWillRange>4~6</initialWillRange>
 		<initialResistanceRange>22~27</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -472,13 +557,24 @@
 		<combatPower>100</combatPower>
 		<canBeSapper>true</canBeSapper>
 		<apparelMoney>1000~1800</apparelMoney>
-		<apparelRequired>
+		<apparelTags>
 			<li>LOTR_Gondor_FountainGuardArmor</li>
 			<li>LOTR_Gondor_FountainGuardHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesPlate</li>
 			<li>LOTR_Handwear_GondorBracersPlate</li>
 			<li>LOTR_Footwear_BootsPlate</li>
 			<li>LOTR_Shield_GondorA</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Gondor_FountainGuardArmor</li>
+			<li>LOTR_Gondor_FountainGuardHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Handwear_GondorBracersPlate</li>
+			<li>LOTR_Footwear_BootsPlate</li>
+			<li>LOTR_Shield_GondorA</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>400~700</weaponMoney>
 		<weaponTags>
@@ -486,9 +582,6 @@
 		</weaponTags>
 		<initialWillRange>4~6</initialWillRange>
 		<initialResistanceRange>22~27</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -503,12 +596,22 @@
 		<combatPower>100</combatPower>
 		<canBeSapper>true</canBeSapper>
 		<apparelMoney>1000~1800</apparelMoney>
-		<apparelRequired>
+		<apparelTags>
 			<li>LOTR_Gondor_FountainGuardArmor</li>
 			<li>LOTR_Gondor_FountainGuardHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesPlate</li>
 			<li>LOTR_Handwear_GondorBracersPlate</li>
 			<li>LOTR_Footwear_BootsPlate</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Gondor_FountainGuardArmor</li>
+			<li>LOTR_Gondor_FountainGuardHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Handwear_GondorBracersPlate</li>
+			<li>LOTR_Footwear_BootsPlate</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>400~700</weaponMoney>
 		<weaponTags>
@@ -517,9 +620,6 @@
 		</weaponTags>
 		<initialWillRange>4~6</initialWillRange>
 		<initialResistanceRange>22~27</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -537,13 +637,24 @@
 		<combatPower>110</combatPower>
 		<canBeSapper>true</canBeSapper>
 		<apparelMoney>1200~2000</apparelMoney>
-		<apparelRequired>
+		<apparelTags>
 			<li>LOTR_Gondor_PlateArmor</li>
 			<li>LOTR_Gondor_GeneralHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesPlate</li>
 			<li>LOTR_Handwear_GondorBracersPlate</li>
 			<li>LOTR_Footwear_BootsPlate</li>
 			<li>LOTR_Shield_GondorA</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Gondor_PlateArmor</li>
+			<li>LOTR_Gondor_GeneralHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Handwear_GondorBracersPlate</li>
+			<li>LOTR_Footwear_BootsPlate</li>
+			<li>LOTR_Shield_GondorA</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>400~700</weaponMoney>
 		<weaponTags>
@@ -551,9 +662,6 @@
 		</weaponTags>
 		<initialWillRange>4~6</initialWillRange>
 		<initialResistanceRange>20~30</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
@@ -575,16 +683,23 @@
 		<itemQuality>Good</itemQuality>
 		<factionLeader>true</factionLeader>
 		<apparelMoney>1600~2400</apparelMoney>
-
 		<apparelTags>
 			<li>LOTR_Gondor_Steward</li>
+			<li>LOTR_Gondor_RoyalPlate</li>
+			<li>LOTR_Gondor_RoyalLeaderHelm</li>
+			<li>LOTR_Handwear_GondorBracersPlate</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Footwear_BootsPlate</li>
 		</apparelTags>
 		<apparelRequired>
 			<li>LOTR_Gondor_RoyalPlate</li>
 			<li>LOTR_Gondor_RoyalLeaderHelm</li>
 			<li>LOTR_Handwear_GondorBracersPlate</li>
+			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Apparel_ChaussesPlate</li>
 			<li>LOTR_Footwear_BootsPlate</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
 		<weaponMoney>500~900</weaponMoney>
 		<weaponTags>
@@ -592,9 +707,6 @@
 		</weaponTags>
 		<initialWillRange>4~6</initialWillRange>
 		<initialResistanceRange>20~30</initialResistanceRange>
-		<requiredWorkTags>
-			<li>Violent</li>
-		</requiredWorkTags>
 		<skills>
 			<li>
 				<skill>Melee</skill>
