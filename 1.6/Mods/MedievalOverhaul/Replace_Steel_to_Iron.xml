@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<!-- Gondor player faction starts with Iron insteald of Steel equipment-->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="LOTR_PlayerGondorFaction"]/apparelStuffFilter/thingDefs/li[text()="Steel"]</xpath>
+		<value>
+			<li>DankPyon_IronIngot</li>
+		</value>
+	</Operation>
+
+	<!-- Starting scenario patch from steel to iron-->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ScenarioDef[defName="LOTR_GondorBastionStart"]/scenario/parts/li/stuff[text()="Steel"]</xpath>
+		<value>
+			<li>DankPyon_IronIngot</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ScenarioDef[defName="LOTR_GondorBastionStart"]/scenario/parts/li/thingDef[text()="Steel"]</xpath>
+		<value>
+			<li>DankPyon_IronIngot</li>
+		</value>
+	</Operation>
+
+	<!-- Furniture now require iron instead of steel -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[
+			defName="LOTR_SimpleTable1x2c" 
+			or defName="LOTR_SimpleTable2x2c" 
+			or defName="LOTR_SimpleTable2x3c"
+			or defName="LOTR_SimpleTable2x4c"
+			or defName="LOTR_ToolRack"
+			or defName="LOTR_QuenchingBucket"
+			or defName="LOTR_QuenchingTrough"
+			or defName="LOTR_Bellows"
+			or defName="LOTR_ToolTable"]/costList/Steel</xpath>
+		<value>
+			<li>DankPyon_IronIngot</li>
+		</value>
+	</Operation>
+
+	<!-- Human trader offers iron instead of steel-->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/TraderKindDef[defName="LOTR_Base_Human_Standard"]/stockGenerators/li/thingDef[text()="Steel"]</xpath>
+		<value>
+			<li>DankPyon_IronIngot</li>
+		</value>
+	</Operation>
+
+</Patch>
