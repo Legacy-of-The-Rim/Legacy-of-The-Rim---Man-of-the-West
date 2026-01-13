@@ -13,8 +13,14 @@
 
 		<apparelMoney>180~600</apparelMoney>
 		<apparelTags>
-			<li>LOTR_Gondor_Footman</li>
-			<li>LOTR_Gondor_Watchman</li>
+			<li>LOTR_Footwear_BootsLeather</li>
+			<li>LOTR_Gondor_FootmanChainmail</li>
+			<li>LOTR_Gondor_FootmanHelm</li>
+			<li>LOTR_Gondor_WatchmanMail</li>
+			<li>LOTR_Gondor_WatchmanHood</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_GondorBracersLeather</li>
 			<li>Neolithic</li>
 		</apparelTags>
 

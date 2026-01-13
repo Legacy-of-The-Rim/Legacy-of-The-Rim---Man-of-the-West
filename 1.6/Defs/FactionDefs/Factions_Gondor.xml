@@ -198,6 +198,7 @@
 					<LOTR_Gondor_FountainGuard>25</LOTR_Gondor_FountainGuard>
 					<LOTR_Gondor_FountainGuard2H>15</LOTR_Gondor_FountainGuard2H>
 					<!-- ==== T5 ==== -->
+					<LOTR_Gondor_General>15</LOTR_Gondor_General>
 					<LOTR_Gondor_Steward>10</LOTR_Gondor_Steward>
 				</options>
 			</li>
@@ -223,7 +224,7 @@
 					<LOTR_Gondor_FountainGuard>25</LOTR_Gondor_FountainGuard>
 					<LOTR_Gondor_FountainGuard2H>15</LOTR_Gondor_FountainGuard2H>
 					<!-- ==== T5 ==== -->
-					 <LOTR_Gondor_General>15</LOTR_Gondor_General>
+					<LOTR_Gondor_General>15</LOTR_Gondor_General>
 					<LOTR_Gondor_Steward>10</LOTR_Gondor_Steward>
 				</options>
 			</li>
