@@ -533,7 +533,6 @@
 				<!--meleeReachRange>3</meleeReachRange-->
 			</li>
 		</tools>
-
 		<recipeMaker>
 			<researchPrerequisite>LOTR_GondorSpears</researchPrerequisite>
 			<skillRequirements>

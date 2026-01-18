@@ -85,7 +85,7 @@
 			<li>LOTR_Apparel_Underpants</li>
 			<li>LOTR_Footwear_BootsLeather</li>
 		</apparelRequired>
-		<weaponMoney>150~200</weaponMoney>
+		<weaponMoney>168~200</weaponMoney>
 		<weaponTags>
 			<li>LOTR_MeleeWeapon_Gondor_SwordFootman</li>
 		</weaponTags>
@@ -125,7 +125,7 @@
 			<li>LOTR_Handwear_GondorBracersLeather</li>
 			<li>LOTR_Footwear_BootsLeather</li>
 		</apparelRequired>
-		<weaponMoney>150~300</weaponMoney>
+		<weaponMoney>168~300</weaponMoney>
 		<weaponTags>
 			<li>LOTR_MeleeWeapon_Gondor_SwordFootman</li>
 		</weaponTags>
@@ -415,7 +415,7 @@
 			<li>LOTR_Footwear_BootsSplinted</li>
 			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
-		<weaponMoney>260~450</weaponMoney>
+		<weaponMoney>300~450</weaponMoney>
 		<weaponTags>
 			<li>LOTR_MeleeWeapon_Gondor_Greatsword</li>
 		</weaponTags>

@@ -968,7 +968,6 @@
 				<showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
 				<fuelIconPath>UI/IconRawWood</fuelIconPath>
 			</li>
-			<li Class="MedievalOverhaul.CompProperties_StoreFuelThing"/>
 			<li Class="CompProperties_Glower">
 				<glowRadius>25</glowRadius>
 				<glowColor>(252,187,113,0)</glowColor>
@@ -1004,7 +1003,6 @@
 							<li MayRequire="VanillaExpanded.VFECore">Stone_Campfire</li>
 							<li MayRequire="VanillaExpanded.VFECore,Ludeon.RimWorld.Ideology">Stone_DarklightCampfire</li>
 							<li MayRequire="OskarPotocki.VFE.Tribals">VFET_LargeFire</li>
-							<li>LOTR_GondorBrazier</li>
 							<li>LOTR_GondorCandelabra</li>
 							<li>LOTR_GondorWallTorch</li>
 						</defs>
