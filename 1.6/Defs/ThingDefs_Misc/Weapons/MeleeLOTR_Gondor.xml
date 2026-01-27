@@ -533,6 +533,11 @@
 				<!--meleeReachRange>3</meleeReachRange-->
 			</li>
 		</tools>
+		<comps>
+			<li Class="GW40kHediffAura.CompProperties_ApparelGiveHediff">
+				<hediffDef>LOTR_Men_InspiringAura</hediffDef>
+			</li>
+		</comps>
 		<recipeMaker>
 			<researchPrerequisite>LOTR_GondorSpears</researchPrerequisite>
 			<skillRequirements>
