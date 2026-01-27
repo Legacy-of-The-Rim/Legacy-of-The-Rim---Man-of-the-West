@@ -18,7 +18,7 @@
 			</li>
 		</backstoryFilters>
 		<factionIconPath>MapIcons/GondorCastle</factionIconPath>
-		<settlementTexturePath>WorldObjects/MedievalSettlement</settlementTexturePath>
+		<settlementTexturePath>MapIcons/LOTR_Settlement</settlementTexturePath>
 		<playerInitialSettlementNameMaker>NamerInitialSettlementColony</playerInitialSettlementNameMaker>
 		<factionNameMaker>NamerFactionTribal</factionNameMaker>
 		<settlementNameMaker>LOTR_Namer_GondorSettlements</settlementNameMaker>

@@ -31,7 +31,7 @@
 			<li>LOTR_Gondor_Steward</li>
 		</fixedLeaderKinds>
 		<factionIconPath>MapIcons/GondorCastle</factionIconPath>
-		<settlementTexturePath>WorldObjects/MedievalSettlement</settlementTexturePath>
+		<settlementTexturePath>MapIcons/LOTR_Settlement</settlementTexturePath>
 		<allowedCultures>
 			<li>LOTR_Gondorian</li>
 		</allowedCultures>

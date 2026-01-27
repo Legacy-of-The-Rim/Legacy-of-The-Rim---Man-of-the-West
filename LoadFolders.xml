@@ -6,7 +6,7 @@
 		<li>1.6</li>
 		<li IfModActive="DankPyon.Medieval.Overhaul">1.6/Mods/MedievalOverhaul</li>
 		<li IfModActive="ShunTheWitch.MechsuitFramework">1.6/Mods/MechsuitFramework</li>
-		<li IfModActive="Ingendum.AnimalApparelFramework">1.6/Mods/AnimalApparelFramework</li>	
+		<li IfModActive="Ingendum.AnimalApparelFramework">1.6/Mods/AnimalApparelFramework</li>
 	</v1.6>
 
 </loadFolders>
