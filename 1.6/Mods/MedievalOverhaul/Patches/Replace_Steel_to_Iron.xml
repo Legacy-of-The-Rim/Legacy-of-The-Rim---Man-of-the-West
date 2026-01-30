@@ -35,7 +35,11 @@
 			or defName="LOTR_QuenchingBucket"
 			or defName="LOTR_QuenchingTrough"
 			or defName="LOTR_Bellows"
-			or defName="LOTR_ToolTable"]/costList/Steel</xpath>
+			or defName="LOTR_ToolTable"
+			or defName="LOTR_Gondor_HorseArmorLightBody"
+			or defName="LOTR_Gondor_HorseArmorLightHead"
+			or defName="LOTR_Gondor_HorseArmorMediumBody"
+			or defName="LOTR_Gondor_HorseArmorMediumHead"]/costList/Steel</xpath>
 			<name>DankPyon_IronIngot</name>
 	</Operation>
 

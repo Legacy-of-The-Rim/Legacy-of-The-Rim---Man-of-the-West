@@ -84,6 +84,8 @@
 					<li>LOTR_QuenchingTrough</li>
 					<li>LOTR_ToolRack</li>
 					<li>LOTR_ToolTable</li>
+					<li>LOTR_Anvil</li>
+					<li>LOTR_Workbench</li>
 				</linkableFacilities>
 			</li>
 		</comps>
@@ -155,6 +157,7 @@
 					<li>LOTR_ToolRack</li>
 					<li>LOTR_Furnace</li>
 					<li>LOTR_ToolTable</li>
+					<li>LOTR_Workbench</li>
 				</linkableFacilities>
 			</li>
 		</comps>
@@ -295,6 +298,8 @@
 					<li>LOTR_QuenchingTrough</li>
 					<li>LOTR_ToolRack</li>
 					<li>LOTR_ToolTable</li>
+					<li>LOTR_Anvil</li>
+					<li>LOTR_Furnace</li>
 				</linkableFacilities>
 			</li>
 		</comps>

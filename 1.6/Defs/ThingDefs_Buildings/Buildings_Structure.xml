@@ -119,7 +119,7 @@
 	<ThingDef ParentName="LOTR_BuildingBase">
 		<defName>LOTR_GondorFireplace</defName>
 		<label>gondor fireplace</label>
-		<description>tbd</description>
+		<description>A solid stone hearth built to give warmth and light within fortified halls. Its fire offers comfort against cold and weariness, and stands as a quiet center of rest and gathering.</description>
 		<graphicData>
 			<texPath>Things/Building/Misc/LOTR_GondorFireplace</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>

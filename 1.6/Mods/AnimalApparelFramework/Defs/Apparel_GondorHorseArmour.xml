@@ -1,27 +1,46 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-	<ThingDef ParentName="ApparelMakeableBase" MayRequire = "Ingendum.AnimalApparelFramework">
-		<defName>LOTR_Gondor_HorseArmorLightBody</defName>
-		<label>gondor horse light body armor</label>
-		<description>tbd</description>
-		<graphicData>
-			<texPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorLightBody_east</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-			<drawSize>2</drawSize>
-		</graphicData>
+	<ThingDef Name="LOTR_HorseApparelMakeableBase" ParentName="ApparelMakeableBase" Abstract="True">
 		<techLevel>Medieval</techLevel>
 		<recipeMaker>
-			<researchPrerequisite>LOTR_GondorBasicArmor</researchPrerequisite>
 			<unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
-			<skillRequirements>
-				<Crafting>4</Crafting>
-			</skillRequirements>
 			<recipeUsers>
 				<li>CraftingSpot</li>
 				<li MayRequire="LOTR.MenOfTheWest">LOTR_Workbench</li>
 				<li MayRequire="LOTR.ShadofOfTheEast">LOTR_OrcWorkbench</li>
 			</recipeUsers>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef Name="LOTR_HorseArmorHelmetMakeableBase" ParentName="ArmorHelmetMakeableBase" Abstract="True">
+		<techLevel>Medieval</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+			<recipeUsers>
+				<li>CraftingSpot</li>
+				<li MayRequire="LOTR.MenOfTheWest">LOTR_Workbench</li>
+				<li MayRequire="LOTR.ShadofOfTheEast">LOTR_OrcWorkbench</li>
+			</recipeUsers>
+		</recipeMaker>
+	</ThingDef>
+
+	<!--                        LIGHT ARMOR                       -->
+
+	<ThingDef ParentName="LOTR_HorseApparelMakeableBase">
+		<defName>LOTR_Gondor_HorseArmorLightBody</defName>
+		<label>gondor horse light body armor</label>
+		<description>A light harness of leather and steel, made to guard a riding horse without hindering its pace. It offers modest protection while preserving speed and endurance.</description>
+		<graphicData>
+			<texPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorLightBody_east</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>2</drawSize>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorBasicArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>4</Crafting>
+			</skillRequirements>
 		</recipeMaker>
 		<costList>
 			<Cloth>30</Cloth>
@@ -32,23 +51,18 @@
 			<WorkToMake>5000</WorkToMake>
 			<Mass>5</Mass>
 			<Flammability>0.6</Flammability>
-			<ArmorRating_Sharp>0.55</ArmorRating_Sharp>
-			<ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+			<ArmorRating_Sharp>0.30</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
 			<ArmorRating_Heat>0.10</ArmorRating_Heat>
-			<Insulation_Cold>14.4</Insulation_Cold>			<!-- like a cloth jacket -->
-			<Insulation_Heat>3</Insulation_Heat>
+			<Insulation_Cold>2</Insulation_Cold>
+			<Insulation_Heat>2</Insulation_Heat>
 			<EquipDelay>2</EquipDelay>
 		</statBases>
-
 		<apparel>
 			<bodyPartGroups>
 				<li>AnimalBody</li>
 				<!--li>AnimalLegs</li-->
 			</bodyPartGroups>
-			<!-- This will in fact FIRST look for sprites based on the defName -->
-			<!-- For example for a Thrumbo: -->
-			<!-- Things/Pawn/Animal/Apparel/Body/Flak/Thrumbo/Thrumbo_[north/east/south].png -->
-			<!-- if no sprite found on that path, it uses the path as usual -->
 			<wornGraphicPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorLightBody</wornGraphicPath>
 			<tags>
 				<li>AnimalApparel</li>
@@ -71,51 +85,34 @@
 		</modExtensions>
 	</ThingDef>
 
-	<ThingDef ParentName="ArmorHelmetMakeableBase" MayRequire = "Ingendum.AnimalApparelFramework">
+	<ThingDef ParentName="LOTR_HorseArmorHelmetMakeableBase">
 		<defName>LOTR_Gondor_HorseArmorLightHead</defName>
 		<label>gondor horse light head armor</label>
-		<description>tbd</description>
+		<description>A light harness of leather and steel, made to guard a riding horse without hindering its pace. It offers modest protection while preserving speed and endurance.</description>
 		<recipeMaker>
 			<researchPrerequisite>LOTR_GondorBasicArmor</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
-			<recipeUsers>
-				<li>CraftingSpot</li>
-				<li MayRequire="LOTR.MenOfTheWest">LOTR_Workbench</li>
-				<li MayRequire="LOTR.ShadofOfTheEast">LOTR_OrcWorkbench</li>
-			</recipeUsers>
 		</recipeMaker>
 		<graphicData>
-			<texPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorLightHead_east</texPath>
+			<texPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorLightHead_south</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>2</drawSize>
 		</graphicData>
-		<techLevel>Medieval</techLevel>
-		<statBases>
-			<WorkToMake>12000</WorkToMake>
-			<MaxHitPoints>150</MaxHitPoints>
-			<Mass>3</Mass>
-			<StuffEffectMultiplierArmor>0.45</StuffEffectMultiplierArmor>
-			<StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
-			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
-			<EquipDelay>1.5</EquipDelay>
-		</statBases>
-
 		<costList>
-			<Cloth>10</Cloth>
-			<Steel>30</Steel>
+			<Steel>20</Steel>
 		</costList>
 		<statBases>
 			<MaxHitPoints>120</MaxHitPoints>
-			<WorkToMake>2000</WorkToMake>
-			<Mass>1</Mass>
-			<Flammability>0.6</Flammability>
-			<ArmorRating_Sharp>0.55</ArmorRating_Sharp>
-			<ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+			<WorkToMake>3000</WorkToMake>
+			<Mass>2</Mass>
+			<Flammability>0.3</Flammability>
+			<ArmorRating_Sharp>0.30</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
 			<ArmorRating_Heat>0.10</ArmorRating_Heat>
-			<Insulation_Cold>14.4</Insulation_Cold>			<!-- like a cloth jacket -->
-			<Insulation_Heat>3</Insulation_Heat>
+			<Insulation_Cold>2</Insulation_Cold>
+			<Insulation_Heat>2</Insulation_Heat>
 			<EquipDelay>2</EquipDelay>
 		</statBases>
 		<apparel>
@@ -145,62 +142,223 @@
 		</modExtensions>
 	</ThingDef>
 
+	<!--                        MEDIUM ARMOR                       -->
 
-
-	<!-- Gondor horse armor body and head test-->
-	<ThingDef ParentName="ApparelMakeableBase" MayRequire = "Ingendum.AnimalApparelFramework">
-		<defName>LOTR_Gondor_HorseArmorLightTest</defName>
-		<label>gondor horse light test armor</label>
-		<description>tbd</description>
+	<ThingDef ParentName="LOTR_HorseApparelMakeableBase">
+		<defName>LOTR_Gondor_HorseArmorMediumBody</defName>
+		<label>gondor horse medium body armor</label>
+		<description>A balanced set of armour that shields horse and rider alike. Cloth and iron are layered to withstand battle while allowing steady movement across the field.</description>
 		<graphicData>
-			<texPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorLight_east</texPath>
+			<texPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorMediumBody_east</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>2</drawSize>
 		</graphicData>
-		<techLevel>Medieval</techLevel>
 		<recipeMaker>
-			<researchPrerequisite>LOTR_GondorBasicArmor</researchPrerequisite>
-			<unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+			<researchPrerequisite>LOTR_GondorStandardArmor</researchPrerequisite>
 			<skillRequirements>
-				<Crafting>4</Crafting>
+				<Crafting>8</Crafting>
 			</skillRequirements>
-			<recipeUsers>
-				<li>CraftingSpot</li>
-				<li MayRequire="LOTR.MenOfTheWest">LOTR_Workbench</li>
-				<li MayRequire="LOTR.ShadofOfTheEast">LOTR_OrcWorkbench</li>
-			</recipeUsers>
 		</recipeMaker>
 		<costList>
-			<Cloth>40</Cloth>
+			<Cloth>80</Cloth>
 			<Steel>60</Steel>
 		</costList>
-
 		<statBases>
-			<MaxHitPoints>120</MaxHitPoints>
-			<WorkToMake>5000</WorkToMake>
-			<Mass>5</Mass>
+			<MaxHitPoints>160</MaxHitPoints>
+			<WorkToMake>12000</WorkToMake>
+			<Mass>10</Mass>
 			<Flammability>0.6</Flammability>
-			<ArmorRating_Sharp>0.55</ArmorRating_Sharp>
-			<ArmorRating_Blunt>0.08</ArmorRating_Blunt>
-			<ArmorRating_Heat>0.10</ArmorRating_Heat>
-			<Insulation_Cold>14.4</Insulation_Cold>			<!-- like a cloth jacket -->
-			<Insulation_Heat>3</Insulation_Heat>
-			<EquipDelay>2</EquipDelay>
+			<ArmorRating_Sharp>0.40</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.20</ArmorRating_Heat>
+			<Insulation_Cold>4</Insulation_Cold>
+			<Insulation_Heat>6</Insulation_Heat>
+			<EquipDelay>3</EquipDelay>
 		</statBases>
 		<apparel>
 			<bodyPartGroups>
 				<li>AnimalBody</li>
 				<li>AnimalLegs</li>
-				<li>AnimalHead</li>
 			</bodyPartGroups>
-			<!-- This will in fact FIRST look for sprites based on the defName -->
-			<!-- For example for a Thrumbo: -->
-			<!-- Things/Pawn/Animal/Apparel/Body/Flak/Thrumbo/Thrumbo_[north/east/south].png -->
-			<!-- if no sprite found on that path, it uses the path as usual -->
-			<wornGraphicPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorLight</wornGraphicPath>
+			<wornGraphicPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorMediumBody</wornGraphicPath>
 			<tags>
 				<li>AnimalApparel</li>
-				<li>LOTR_Gondor_HorseArmorLight</li>
+				<li>LOTR_Gondor_HorseArmorMedium</li>
+				<li>defNameHorse</li>
+			</tags>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Gondor_Knight_Horse</li>
+			</defaultOutfitTags>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+		</apparel>
+		<modExtensions>
+			<li Class="AnimalGear.AnimalApparelDefExtension">
+				<showCoverageForBodyType>QuadrupedAnimalWithPaws</showCoverageForBodyType>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_HorseArmorHelmetMakeableBase">
+		<defName>LOTR_Gondor_HorseArmorMediumHead</defName>
+		<label>gondor horse medium head armor</label>
+		<description>A balanced set of armour that shields horse and rider alike. Cloth and iron are layered to withstand battle while allowing steady movement across the field.</description>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorStandardArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorMediumHead_south</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>2</drawSize>
+		</graphicData>
+		<costList>
+			<Steel>50</Steel>
+		</costList>
+		<statBases>
+			<MaxHitPoints>160</MaxHitPoints>
+			<WorkToMake>9000</WorkToMake>
+			<Mass>10</Mass>
+			<Flammability>0.6</Flammability>
+			<ArmorRating_Sharp>0.40</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.20</ArmorRating_Heat>
+			<Insulation_Cold>4</Insulation_Cold>
+			<Insulation_Heat>6</Insulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>AnimalHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorMediumHead</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<tags>
+				<li>AnimalApparel</li>
+				<li>LOTR_Gondor_HorseArmorMedium</li>
+				<li>defNameHorse</li>
+			</tags>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Gondor_Knight_Horse</li>
+			</defaultOutfitTags>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+		</apparel>
+		<modExtensions>
+			<li Class="AnimalGear.AnimalApparelDefExtension">
+				<showCoverageForBodyType>QuadrupedAnimalWithPaws</showCoverageForBodyType>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+
+	<!--                        HEAVY ARMOR                       -->
+
+	<ThingDef ParentName="LOTR_HorseApparelMakeableBase">
+		<defName>LOTR_Gondor_HorseArmorHeavyBody</defName>
+		<label>gondor horse heavy body armor</label>
+		<description>A full suit of war armour for a mounted steed, forged to endure the fiercest clashes. Its weight is great, but so is the protection it grants in battle.</description>
+		<graphicData>
+			<texPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorHeavyBody_east</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>2</drawSize>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorAdvancedArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>12</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<costList>
+			<Cloth>80</Cloth>
+			<Steel>100</Steel>
+		</costList>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>20000</WorkToMake>
+			<Mass>20</Mass>
+			<Flammability>0.5</Flammability>
+			<ArmorRating_Sharp>0.60</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.20</ArmorRating_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>4</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>AnimalBody</li>
+				<li>AnimalLegs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorHeavyBody</wornGraphicPath>
+			<tags>
+				<li>AnimalApparel</li>
+				<li>LOTR_Gondor_HorseArmorHeavy</li>
+				<li>defNameHorse</li>
+			</tags>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Gondor_Knight_Horse</li>
+			</defaultOutfitTags>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+		</apparel>
+		<modExtensions>
+			<li Class="AnimalGear.AnimalApparelDefExtension">
+				<showCoverageForBodyType>QuadrupedAnimalWithPaws</showCoverageForBodyType>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_HorseArmorHelmetMakeableBase">
+		<defName>LOTR_Gondor_HorseArmorHeavyHead</defName>
+		<label>gondor horse heavy head armor</label>
+		<description>A full suit of war armour for a mounted steed, forged to endure the fiercest clashes. Its weight is great, but so is the protection it grants in battle.</description>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_GondorAdvancedArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>12</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorHeavyHead_south</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>2</drawSize>
+		</graphicData>
+		<costList>
+			<Steel>60</Steel>
+		</costList>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>16000</WorkToMake>
+			<Mass>10</Mass>
+			<Flammability>0.5</Flammability>
+			<ArmorRating_Sharp>0.60</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.20</ArmorRating_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>4</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>AnimalHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Animal/Apparel/Horse/LOTR_Gondor_HorseArmorHeavyHead</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<tags>
+				<li>AnimalApparel</li>
+				<li>LOTR_Gondor_HorseArmorHeavy</li>
 				<li>defNameHorse</li>
 			</tags>
 			<layers>
